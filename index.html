@@ -551,7 +551,7 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
           <div id="reservationFormErrors" class="reservation-errors" style="display: none; background-color: #f8d7da; color: #721c24; padding: 12px; border-radius: 4px; margin-bottom: 15px; border: 1px solid #f5c6cb; min-height: 20px; font-size: 13px;"></div>
           <form id="reservationFormWrapper" class="reservation-form" action="https://formspree.io/f/mnjozpep" method="POST">
             <div class="form-group">
-              <label for="reservation-surname">Nachname</label>
+              <label for="surname">Nachname</label>
               <input type="text" id="reservation-surname" name="surname" placeholder="Ihr Nachname" required />
             </div>
             
@@ -1621,7 +1621,7 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
 
       // Validierungsfunktion für Reservierungsformular
       function validateReservationForm() {
-        const surname = document.getElementById('surname').value.trim();
+        const surname = document.getElementById('reservation-surname').value.trim();
         const date = document.getElementById('date').value;
         const guests = document.getElementById('guests').value;
         const timeFrom = document.getElementById('timeFrom').value;
