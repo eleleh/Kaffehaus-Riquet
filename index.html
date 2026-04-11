@@ -1012,7 +1012,7 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
         setupTimelineVideoEventListeners();
 
         // Carousel für Timeline Videos
-        const timelineVideoItems = document.querySelectorAll('.trigger-box[data-step="6"] .timeline-video-item');
+        const timelineVideoItems = document.querySelectorAll('.trigger-box[data-step="step-6"] .timeline-video-item');
         const prevBtn = document.querySelector('.timeline-carousel-prev');
         const nextBtn = document.querySelector('.timeline-carousel-next');
         let currentVideoIndex = 0;
@@ -1071,7 +1071,7 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
 
           // Keyboard Navigation (Arrow keys)
           document.addEventListener('keydown', (e) => {
-            const trigger = document.querySelector('.trigger-box[data-step="6"]');
+            const trigger = document.querySelector('.trigger-box[data-step="step-6"]');
             if (!trigger) return;
             
             const rect = trigger.getBoundingClientRect();
