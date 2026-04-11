@@ -1,0 +1,1825 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Kaffeehaus Riquet</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" type="text/css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <ul class="nav-center">
+        <li>
+          <a href="#home"
+            ><img class="logo" src="assets/logo.svg" alt="logo"
+          /></a>
+        </li>
+        <li><a href="#timeline">Timeline</a></li>
+        <li><a href="#podcast">Podcast</a></li>
+        <li><a href="#social">Social Kanäle</a></li>
+        <li><a href="#angebote">Angebote</a></li>
+      </ul>
+      <!-- Reservieren Button -->
+      <a href="#reservation" class="reserve-btn">Reservieren</a>
+      <!-- Hamburger Menu Button -->
+      <button id="hamburgerBtn" class="hamburger-btn" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="mobile-menu">
+      <ul class="mobile-nav">
+        <li><a href="#home" class="mobile-nav-link">Home</a></li>
+        <li><a href="#timeline" class="mobile-nav-link">Timeline</a></li>
+        <li><a href="#podcast" class="mobile-nav-link">Podcast</a></li>
+        <li><a href="#social" class="mobile-nav-link">Social Kanäle</a></li>
+        <li><a href="#angebote" class="mobile-nav-link">Angebote</a></li>
+      </ul>
+    </div>
+
+    <!-- Header with image -->
+    <header id="home" class="bgimg">
+      <div class="hero-content">
+        <h1 class="hero-title">Kaffeehaus</h1>
+        <h1 class="hero-title">Riquet</h1>
+        <div class="hero-logo-container">
+          <a href="#home" class="hero-logo-link">
+            <img class="hero-logo" src="assets/logo.svg" alt="Kaffeehaus Riquet Logo" />
+          </a>
+        </div>
+        <p class="hero-subtitle">Entdecken Sie 280 Jahre Geschichte</p>
+        <a href="#timeline" class="hero-cta">Die Geschichte erkunden</a>
+        <div class="scroll-indicator">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </header>
+
+    <!--Scrollytelling Section-->
+    <section class="scrollytelling-section" id="timeline">
+      <div class="section-timeline-heading">
+        <div class="container">
+          <div class="padding-vertical-xlarge">
+            <div class="timeline-main_heading-wrapper">
+              <div class="margin-bottom-medium">
+                <h2>Alles begann schon 1745</h2>
+              </div>
+              <p class="paragraph-large">
+                Der Duft von Tee und Kakao liegt in der Luft, 
+                ein kleiner Handel schlägt seine ersten Wurzeln in Leipzig. 
+                Jahr für Jahr wächst daraus mehr als nur ein Geschäft – es entsteht eine Geschichte. 
+                Von fernen Waren bis zu den Elefanten am Riquet-Haus.
+                Jede Zeit hinterlässt ihre Spuren. Kommen Sie mit auf eine Reise durch fast drei Jahrhunderte Genuss, 
+                Wandel und Vision.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Timeline Accordion -->
+      <div class="timeline-accordion-wrapper">
+        <button class="timeline-accordion-header" id="timelineAccordion">
+          <span class="accordion-title">Die Geschichte des Riquet-Hauses</span>
+          <span class="accordion-icon">▼</span>
+        </button>
+        <div class="timeline-accordion-intro">
+          <p>Erleben Sie 280 Jahre Leipziger Geschichte – von den Anfängen der Schokoladenkunst bis zur modernen Lebensart.</p>
+        </div>
+      </div>
+
+      <!-- Scroll Trigger Boxes -->
+      <div class="scroll-trigger-container">
+        <!-- Progress Indicators -->
+        <div class="progress-indicators">
+          <div class="progress-dot active" data-step="0" title="1745 – Ein Duft liegt in der Luft">
+            <span class="dot-label">1745</span>
+          </div>
+          <div class="progress-dot" data-step="1" title="1791–1850 – Die Idee wächst weiter">
+            <span class="dot-label">1850</span>
+          </div>
+          <div class="progress-dot" data-step="2" title="1890–1905 – Der Moment des Aufbruchs">
+            <span class="dot-label">1890</span>
+          </div>
+          <div class="progress-dot" data-step="3" title="1908/09 – Ein Haus wird zum Symbol">
+            <span class="dot-label">1909</span>
+          </div>
+          <div class="progress-dot" data-step="4" title="1946/47 – Ein Bruch in der Geschichte">
+            <span class="dot-label">1947</span>
+          </div>
+          <div class="progress-dot" data-step="5" title="1994–1996 – Die Rückkehr des Lichts">
+            <span class="dot-label">1996</span>
+          </div>
+          <div class="progress-dot" data-step="6" title="Heute – Ein Ort zum Verweilen">
+            <span class="dot-label">Heute</span>
+          </div>
+        </div>
+
+        <!-- Period 1: 1745 -->
+        <div class="trigger-box" data-step="0" data-layout="left" data-title="1745 – Ein Duft liegt in der Luft" data-text="Jean George Riquet öffnet in Leipzig die Türen zu einer neuen Welt: Tee, Kaffee, Gewürze aus der Ferne. Bald wird sein Laden zur ersten Adresse für feine Genüsse – selbst Goethe soll hier seiner Schokoladenlust nachgegeben haben." data-img="assets/1745.jpg" data-audio="audio/424790__bolkmar__crowded-street-at-medieval-market.wav">
+          <div class="trigger-image">
+            <img src="assets/timeline/riquet_goete_schoko.png" alt="Periode 1745" />
+          </div>
+          <div class="trigger-content">
+            <div class="trigger-date">1745</div>
+            <h3>Ein Duft liegt in der Luft</h3>
+            <p>Jean George Riquet öffnet in Leipzig die Türen zu einer neuen Welt: Tee, Kaffee, Gewürze aus der Ferne. Bald wird sein Laden zur ersten Adresse für feine Genüsse – selbst Goethe soll hier seiner Schokoladenlust nachgegeben haben.</p>
+          </div>
+        </div>
+
+        <!-- Period 2: 1791–1850 -->
+        <div class="trigger-box" data-step="1" data-layout="right" data-title="1791–1850 – Die Idee wächst weiter" data-text="Nach Riquets Tod lebt sein Traum weiter. Neffe und Nachfolger erweitern das Sortiment, Christian Friedrich Meyer führt es in neue Zeiten. Tee trifft Kakao, Marmelade auf edle Tropfen und fernöstliche Waren. Leipzig entdeckt seinen ersten echten Feinkosttempel." data-img="assets/1850.jpg" data-audio="audio/industrial-era-ambience.wav">
+          <div class="trigger-content">
+            <div class="trigger-date">1850</div>
+            <h3>Die Idee wächst weiter</h3>
+            <p>Nach Riquets Tod lebt sein Traum weiter. Sein Sohn und Christian Friedrich Meyer erweitern das Sortiment und führen es in neue Zeiten. Tee trifft Kakao, Marmelade auf edle Tropfen und fernöstliche Waren. Leipzig entdeckt seinen ersten echten Feinkosttempel.</p>
+          </div>
+          <div class="trigger-image">
+            <img src="assets/timeline/nachfolger.png" alt="Periode 1850" />
+          </div>
+        </div>
+
+        <!-- Period 3: 1890–1905 -->
+        <div class="trigger-box" data-step="2" data-layout="left" data-title="1890–1905 – Der Moment des Aufbruchs" data-text="Jetzt wird nicht nur gehandelt, sondern geschaffen. Riquet beginnt, eigenen Kakao zu produzieren – erst in der Stadt, dann vor den Toren Leipzigs. Die Firma wächst rasant, Maschinen laufen, Menschen arbeiten, Visionen nehmen Form an." data-img="assets/1890.jpg" data-audio="audio/modern-cafe-atmosphere.wav">
+          <div class="trigger-image">
+            <img src="assets/timeline/fabrike_1890_1.png" alt="1890" />
+          </div>
+          <div class="trigger-content">
+            <div class="trigger-date">1890</div>
+            <h3>Der Moment des Aufbruchs</h3>
+            <p>Jetzt wird nicht nur gehandelt, sondern geschaffen. Riquet beginnt, eigenen Kakao zu produzieren – erst in der Stadt, dann vor den Toren Leipzigs. Die Firma wächst rasant, Maschinen laufen, Menschen arbeiten, Visionen nehmen Form an.</p>
+          </div>
+        </div>
+
+        <!-- Period 4: 1908/09 -->
+        <div class="trigger-box" data-step="3" data-layout="right" data-title="1908/09 – Ein Haus wird zum Symbol" data-text="Mit dem Riquet-Haus bekommt die Geschichte ein Gesicht: Jugendstil, Pagodendach, schimmernde Mosaike. Und über allem wachen die Elefanten am Eingang – stark, stolz, unvergesslich. Leipzig hat ein neues Wahrzeichen." data-img="assets/Riquethaus1909.jpg" data-audio="audio/modern-cafe-atmosphere.wav">
+          <div class="trigger-content">
+            <div class="trigger-date">1909</div>
+            <h3>Ein Haus wird zum Symbol</h3>
+            <p>Mit dem Riquet-Haus bekommt die Geschichte ein Gesicht: Jugendstil, Pagodendach, schimmernde Mosaike. Und über allem wachen die Elefanten am Eingang – stark, stolz, unvergesslich. Leipzig hat ein neues Wahrzeichen.</p>
+          </div>
+          <div class="trigger-image">
+            <img src="assets/timeline/riquethaus.png" alt="1909" />
+          </div>
+        </div>
+
+        <!-- Period 5: 1946/47 -->
+        <div class="trigger-box" data-step="4" data-layout="left" data-title="1946/47 – Ein Bruch in der Geschichte" data-text="Der Krieg hinterlässt Spuren. Riquet wird enteignet, Schokolade weicht Bonbons, Namen ändern sich. Doch die Elefanten bleiben – stumme Zeugen einer bewegten Zeit." data-img="assets/1947.jpg" data-audio="audio/modern-cafe-atmosphere.wav">
+          <div class="trigger-image">
+            <img src="assets/timeline/konsu.png" alt="1947" />
+          </div>
+          <div class="trigger-content">
+            <div class="trigger-date">1947</div>
+            <h3>Ein Bruch in der Geschichte</h3>
+            <p>Der Krieg hinterlässt tiefe Spuren. Das Riquethaus wird enteignet. Die Schokoladenproduktion endet, Bonbons übernehmen ihren Platz. Ab Mitte der 1960er-Jahre entstehen in der ehemaligen Schokoladenfabrik die legendären Pfeffis. Doch die Elefanten bleiben – stumme Zeugen einer bewegten Zeit. </p>
+          </div>
+        </div>
+
+        <!-- Period 6: 1994–1996 -->
+        <div class="trigger-box" data-step="5" data-layout="right" data-title="1994–1996 – Die Rückkehr des Lichts" data-text="Nach Jahren des Wartens wird das Haus behutsam restauriert. Der Turm erhebt sich wieder, Geschichte wird bewahrt. 1996 öffnet das Kaffeehaus Riquet – und mit ihm kehren Genuss und Leben zurück." data-img="assets/1996.jpg" data-audio="audio/modern-cafe-atmosphere.wav">
+          <div class="trigger-content">
+            <div class="trigger-date">1996</div>
+            <h3>Die Rückkehr des Lichts</h3>
+            <p>Nach Jahren des Wartens wird das Haus behutsam restauriert. Der Turm erhebt sich wieder, Geschichte wird bewahrt. 1996 öffnet das Kaffeehaus Riquet und mit ihm kehren Genuss und Leben zurück. </p>
+          </div>
+          <div class="trigger-image">
+            <img src="assets/timeline/resta1990.png" alt="1996" />
+          </div>
+        </div>
+
+           <!-- Period 7: Heute -->
+        <div class="trigger-box" data-step="6" data-layout="left" data-title="Heute – Ein Ort zum Verweilen" data-text="Zwischen Jugendstil und Kaffeeduft treffen sich Vergangenheit und Gegenwart. Das Riquet-Haus ist kein Museum – sondern ein lebendiger Ort. Zum Genießen, Staunen und Ankommen." data-img="assets/heute.webp" data-audio="audio/modern-cafe-atmosphere.wav">
+          <div class="trigger-image" style="position: relative; display: flex; justify-content: center; align-items: center; height: auto; min-height: 450px; margin: 0 auto; gap: 20px; padding: 0 60px;">
+            <!-- Left Arrow -->
+            <button class="timeline-carousel-arrow timeline-carousel-prev" style="position: absolute; left: 20px; top: 50%; transform: translateY(-50%); background: rgba(182, 69, 44, 0.8); border: none; color: white; font-size: 16px; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; z-index: 20; display: flex; align-items: center; justify-content: center; text-align: center; line-height: 1;">◄</button>
+            
+            <!-- Video Container -->
+            <div class="timeline-carousel-container" style="position: relative; height: 100%; aspect-ratio: 9/16; overflow: hidden; border-radius: 12px;">
+              <!-- Video 1 -->
+              <div class="timeline-video-item" style="position: absolute; width: 100%; height: 100%; opacity: 1; transition: opacity 0.3s ease; pointer-events: auto;">
+                <div class="video-player-wrapper" style="position: relative; width: 100%; height: 100%; background: #000;">
+                  <video width="100%" height="100%" playsinline class="timeline-video timeline-video-1" data-video-index="0" style="width: 100%; height: 100%; object-fit: cover; cursor: pointer; pointer-events: auto;">
+                    <source src="assets/timeline/heute/video-1.mp4" type="video/mp4">
+                    Ihr Browser unterstützt Videos nicht.
+                  </video>
+                  <button class="timeline-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 70px; height: 70px; border-radius: 50%; background-color: rgba(182, 69, 44, 0.8); border: none; color: white; font-size: 24px; cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 10; line-height: 1; padding: 0; pointer-events: auto;">▶</button>
+                </div>
+              </div>
+
+              <!-- Video 2 -->
+              <div class="timeline-video-item" style="position: absolute; width: 100%; height: 100%; opacity: 0; transition: opacity 0.3s ease; pointer-events: none;">
+                <div class="video-player-wrapper" style="position: relative; width: 100%; height: 100%; background: #000;">
+                  <video width="100%" height="100%" playsinline class="timeline-video timeline-video-2" data-video-index="1" style="width: 100%; height: 100%; object-fit: cover; cursor: pointer; pointer-events: none;">
+                    <source src="assets/timeline/heute/video-2.mp4" type="video/mp4">
+                    Ihr Browser unterstützt Videos nicht.
+                  </video>
+                  <button class="timeline-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 70px; height: 70px; border-radius: 50%; background-color: rgba(182, 69, 44, 0.8); border: none; color: white; font-size: 24px; cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 10; line-height: 1; padding: 0; pointer-events: auto;">▶</button>
+                </div>
+              </div>
+
+              <!-- Video 3 -->
+              <div class="timeline-video-item" style="position: absolute; width: 100%; height: 100%; opacity: 0; transition: opacity 0.3s ease; pointer-events: none;">
+                <div class="video-player-wrapper" style="position: relative; width: 100%; height: 100%; background: #000;">
+                  <video width="100%" height="100%" playsinline class="timeline-video timeline-video-3" data-video-index="2" style="width: 100%; height: 100%; object-fit: cover; cursor: pointer; pointer-events: none;">
+                    <source src="assets/timeline/heute/video-3.mp4" type="video/mp4">
+                    Ihr Browser unterstützt Videos nicht.
+                  </video>
+                  <button class="timeline-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 70px; height: 70px; border-radius: 50%; background-color: rgba(182, 69, 44, 0.8); border: none; color: white; font-size: 24px; cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 10; line-height: 1; padding: 0; pointer-events: auto;">▶</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Arrow -->
+            <button class="timeline-carousel-arrow timeline-carousel-next" style="position: absolute; right: 20px; top: 50%; transform: translateY(-50%); background: rgba(182, 69, 44, 0.8); border: none; color: white; font-size: 16px; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; z-index: 20; display: flex; align-items: center; justify-content: center; text-align: center; line-height: 1;">►</button>
+          </div>
+          <div class="trigger-content">
+            <div class="trigger-date">Heute</div>
+            <h3>Ein Ort zum Verweilen</h3>
+            <p>Zwischen Jugendstil und Kaffeeduft treffen sich Vergangenheit und Gegenwart. Das Riquet-Haus ist kein Museum – sondern ein lebendiger Ort. Zum Genießen, Staunen und Ankommen. </p>
+          </div>
+        </div>
+    </section>
+
+    <!-- Media Gallery Section (Podcast & Video) -->
+    <section class="media-gallery-section" id="podcast">
+      <div class="media-container">
+        <!-- Header -->
+        <div class="media-header">
+          <h2>Geschichte zum Anhören</h2>
+          <p>Lehnen Sie sich zurück und hören Sie, wie Geschichte lebendig wird.</p>
+          <div class="podcast-icon-large">🎙️</div>
+        </div>
+
+        <!-- Media Grid: Podcast Info + Episodes -->
+        <div class="media-grid">
+          <!-- Podcast Info Container (Left) -->
+          <div class="media-item media-podcast-info">
+            <div class="podcast-header-section">
+              <h3>Podcast: Zwischen Elefanten und Espresso</h3>
+              <p class="podcast-intro">Tauchen Sie in faszinierende Gespräche über die Welt des Kaffees und die Geschichte des Riquet-Hauses ein. Hören Sie inspirierende Stories von Menschen, die das Kaffeehaus über Jahrzehnte geprägt haben.</p>
+            </div>
+            
+            <!-- Podcaster Bilder -->
+            <div class="podcasters-gallery">
+              <div class="podcaster-card">
+                <img src="assets/podcast/frau_podcast.jpg" alt="Podcast Rezipient" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Episodes List Container (Right) -->
+          <div class="media-item media-episodes-list">
+            <h3>Episoden</h3>
+            <!-- Podcast Episodes List -->
+            <div class="podcast-player">
+                <div class="podcast-episode">
+                  <div class="episode-header">
+                    <h4>Episode 1: Der Anfang eines Traums</h4>
+                    <p class="episode-description">Mit nur 16 Jahren kommt Jean George Riquet 1745 nach Leipzig. Als Glaubensflüchtling beginnt er hier ein neues Leben – mit Mut, Unternehmergeist und dem Handel exotischer Waren wie Kaffee und Kakao. Diese Episode erzählt von einem Neuanfang, der Geschichte schreibt.
+                  
+</div>
+                  <div class="custom-player">
+                    <button class="play-button" onclick="toggleAudio(this)"></button>
+                    <audio src="assets/podcast/episode 1.mp3" type="audio/mpeg"></audio>
+                    <div class="player-progress">
+                      <div class="progress-bar"></div>
+                    </div>
+                    <span class="player-time">0:00</span>
+                  </div>
+                </div>
+                <div class="podcast-episode">
+                  <div class="episode-header">
+                    <h4>Episode 2: Vertrauen als Geschäftsmodell</h4>
+                    <p class="episode-description">Über Generationen hinweg wächst das Handelshaus Riquet durch Verlässlichkeit, familiären Zusammenhalt und starke Netzwerke. Vertrauen wird zum zentralen Erfolgsfaktor – und sichert Kontinuität in bewegten Zeiten.</p>
+                  </div>
+                  <div class="custom-player">
+                    <button class="play-button" onclick="toggleAudio(this)"></button>
+                    <audio src="assets/podcast/episode 2.mp3" type="audio/mpeg"></audio>
+                    <div class="player-progress">
+                      <div class="progress-bar"></div>
+                    </div>
+                    <span class="player-time">0:00</span>
+                  </div>
+                </div>
+                <div class="podcast-episode podcast-episode-coming-soon">
+                  <div class="episode-header">
+                    <h4>Episode 3: Die Fabrik und die Maschinen</h4>
+                    <p class="episode-description"></p>
+                    <div class="coming-soon-badge">In Arbeit</div>
+                  </div>
+                  <div class="custom-player">
+                    <button class="play-button no-animation" onclick="return false;" disabled></button>
+                    <audio src="assets/media/podcast-episode-3.mp3" type="audio/mpeg"></audio>
+                    <div class="player-progress">
+                      <div class="progress-bar"></div>
+                    </div>
+                    <span class="player-time">0:00</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Media Section -->
+    <section class="video-gallery-section" id="social">
+      <div class="video-container">
+        <!-- Header -->
+        <div class="video-header">
+          <h2>@riquethaus</h2>
+          <p>Ein Ort mit Geschichte – jeden Tag neu erzählt.</p>
+          <p>Geschichte endet nicht im Archiv. Sie lebt weiter – Tag für Tag, Tasse für Tasse.
+Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riquethaus: besondere Momente, neue Kreationen, historische Details und das lebendige Treiben im Café.</p>
+          <p>Verpassen Sie keine neuen Kapitel – folgen Sie uns auf Instagram und Facebook.</p>
+          <div class="social-links">
+            <a href="https://www.instagram.com/riquethaus/" target="_blank" class="social-icon" title="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/pages/Riquet-Kaffehaus/164233723594776" target="_blank" class="social-icon" title="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Instagram Feed -->
+        <div class="insta-wrapper">
+          <div class="insta-item">
+            <img src="assets/social-media-section/social_1.jpg" alt="Instagram Post">
+          </div>
+          <div class="insta-item">
+            <div class="video-player-wrapper" style="position: relative; aspect-ratio: 9/16; background: #000; border-radius: 12px; overflow: hidden; width: 100%; height: 100%;">
+              <video width="100%" height="100%" playsinline class="social-video social-video-1" data-video-index="0" style="width: 100%; height: 100%; object-fit: cover; cursor: pointer;">
+                <source src="assets/social-media-section/video_team2.mp4" type="video/mp4">
+                Ihr Browser unterstützt Videos nicht.
+              </video>
+              <button class="timeline-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 70px; height: 70px; border-radius: 50%; background-color: rgba(182, 69, 44, 0.8); border: none; color: white; font-size: 24px; cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 10; line-height: 1; padding: 0; pointer-events: none;">▶</button>
+            </div>
+          </div>
+          <div class="insta-item">
+            <img src="assets/social-media-section/social_3.jpg" alt="Instagram Post">
+          </div>
+          <div class="insta-item">
+            <div class="video-player-wrapper" style="position: relative; aspect-ratio: 9/16; background: #000; border-radius: 12px; overflow: hidden; width: 100%; height: 100%;">
+              <video width="100%" height="100%" playsinline class="social-video social-video-2" data-video-index="1" style="width: 100%; height: 100%; object-fit: cover; cursor: pointer;">
+                <source src="assets/social-media-section/video_macaroon.mp4" type="video/mp4">
+                Ihr Browser unterstützt Videos nicht.
+              </video>
+              <button class="timeline-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 70px; height: 70px; border-radius: 50%; background-color: rgba(182, 69, 44, 0.8); border: none; color: white; font-size: 24px; cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 10; line-height: 1; padding: 0; pointer-events: none;">▶</button>
+            </div>
+          </div>
+          <div class="insta-item">
+            <img src="assets/social-media-section/social_5.jpg" alt="Instagram Post">
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Special Section with Gradient Background -->
+    <section class="special-section" id="angebote">
+      <div class="special-container">
+        <h2>Angebote für Sie</h2>
+        <p class="special-headingtext">
+          Seit Generationen steht das Riquethaus für Genuss, Handwerkskunst und besondere Momente. Unsere Angebote verbinden traditionelle Rezepturen mit zeitgemäßem Café-Erlebnis – zum Teilen, Verweilen und Wiederkommen.
+        </p>
+        <div class="podcast-icon-large">☕</div>
+        <div class="special-gallery-scroll" id="specialGalleryScroll">
+          <!-- Reihe 1 -->
+          <div class="chess-row">
+            <div class="chess-item image-item">
+              <img src="assets/vitrine/torte.webp" alt="Ganze Torte" />
+            </div>
+            <div class="chess-item glass-container">
+              <h3>Unsere Tortenklassiker</h3>
+              <p>Sorgfältig gebacken, liebevoll verziert und nach traditionellen Rezepten zubereitet. Jede Torte erzählt von Handwerkskunst und Genusskultur, die im Riquethaus seit Jahrzehnten gepflegt wird.</p>
+            </div>
+            <div class="chess-item image-item">
+              <img src="assets/vitrine/torteundkaffee.webp" alt="Kaffee & Stück Torte" />
+            </div>
+            <div class="chess-item glass-container">
+              <h3>Perfekte Begleitung</h3>
+              <p>Ob kräftiger Espresso oder cremiger Cappuccino – unsere Kaffeespezialitäten harmonieren perfekt mit einem Stück Torte. Ein Moment zum Innehalten und Genießen.</p>
+            </div>
+          </div>
+          
+          <!-- Reihe 2 -->
+          <div class="chess-row">
+            <div class="chess-item glass-container">
+              <h3>Ein Blick auf die Auswahl</h3>
+              <p>Unsere Vitrine zeigt die Vielfalt des Hauses: feine Kuchen, süße Spezialitäten und saisonale Highlights. Lassen Sie sich inspirieren und entdecken Sie Ihren persönlichen Favoriten.</p>
+            </div>
+            <div class="chess-item image-item">
+              <img src="assets/vitrine/vitrine.webp" alt="Vitrine" />
+            </div>
+            <div class="chess-item glass-container">
+              <h3>Gemeinsam genießen</h3>
+              <p>Das Riquethaus ist mehr als ein Café – es ist ein Treffpunkt. Für Gespräche, Begegnungen und gemeinsame Momente bei einer guten Tasse Kaffee.</p>
+            </div>
+            <div class="chess-item image-item">
+              <img src="assets/vitrine/capucchino.jpg" alt="Vier Tassen Kaffee" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" >
+      <div class="about-location-container">
+        <!-- Linke Seite: About Text -->
+        <div class="about-location-text">
+          <h2>Besuchen Sie uns im Kaffeehaus Riquet</h2>
+          
+          <p>
+            Das historische Kaffeehaus Riquet in Leipzig ist mehr als nur ein Café – es ist ein Zeitzeuge von 280 Jahren deutscher Geschichte. Mit seiner einzigartigen Jugendstil-Architektur und den legendären Elefanten am Eingang, zieht es Besucher aus aller Welt an.
+          </p>
+
+          <p>
+            Hier verbinden sich Vergangenheit und Gegenwart. Genießen Sie authentischen Kaffee und feine Spezialitäten in einer Atmosphäre, die Geschichte zum Leben erweckt.
+          </p>
+
+          <h3>Öffnungszeiten:</h3>
+          <ul class="no-checkmark">
+            <li>Täglich: 08:00 – 20:00 Uhr</li>
+          </ul>
+
+          <h3>Kontakt:</h3>
+          <ul class="no-checkmark">
+            <li>Adresse: Schuhmachergäßchen 1, 04109 Leipzig</li>
+            <li>Telefon: +49 (341) 123-456</li>
+            <li>E-Mail: info@riquethaus.de</li>
+          </ul>
+
+          <a href="#reservation" class="about-location-btn">Tisch Reservieren</a>
+        </div>
+
+        <!-- Rechte Seite: Galerie Bilder -->
+        <div class="about-location-gallery">
+          <div class="gallery-item gallery-item-large">
+            <img src="assets/footer/aussenseite.jpg" alt="Riquethaus Außenseite" />
+          </div>
+          <div class="gallery-item">
+            <img src="assets/footer/innen-1.jpg" alt="Riquethaus Innenraum" />
+          </div>
+          <div class="gallery-item">
+            <img src="assets/footer/innen-2.jpg" alt="Riquethaus Innen Details" />
+          </div>
+          <div class="gallery-item">
+            <img src="assets/footer/eingang.jpg" alt="Riquethaus Eingang" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Content -->
+      <div class="footer-content">
+        <!-- Linke Spalte (2/3): Links -->
+        <div class="footer-column footer-left">
+          <ul>
+            <li><a href="#timeline">Timeline</a></li>
+            <li><a href="#podcast">Podcast</a></li>
+            <li><a href="#social">Social</a></li>
+            <li><a href="#specialGalleryScroll">Angebot</a></li>
+            <li><a href="https://riquethaus.de/kontakt/" target="_blank">Impressum</a></li>
+            <li><a href="https://riquethaus.de/datenschutz/" target="_blank">Datenschutz</a></li>
+          </ul>
+        </div>
+
+        <!-- Mittlere Spalte: Kontaktformular -->
+        <div class="footer-column footer-contact">
+          <h4>Kontaktieren Sie uns</h4>
+          <div id="contactFormErrors" class="contact-errors" style="display: none; background-color: #f8d7da; color: #721c24; padding: 8px; border-radius: 4px; margin-bottom: 10px; border: 1px solid #f5c6cb; font-size: 12px;"></div>
+          <form id="contactFormWrapper" class="contact-form" action="https://formspree.io/f/mnjozpep" method="POST">
+            <input type="text" id="name" name="name" placeholder="Ihr Name" required />
+            <input type="email" id="email" name="email" placeholder="Ihre E-Mail" required />
+            <textarea id="message" name="message" placeholder="Ihre Nachricht" rows="3" required></textarea>
+            <button type="submit" class="contact-submit-btn">Nachricht absenden</button>
+          </form>
+        </div>
+
+        <!-- Rechte Spalte (1/3): Social Icons -->
+        <div class="footer-column footer-right">
+          <div class="footer-social">
+            <h4>Folgen Sie uns</h4>
+            <div class="social-links">
+              <a href="https://www.instagram.com/riquethaus/" target="_blank" class="social-icon" title="Instagram">
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a href="https://www.facebook.com/pages/Riquet-Kaffeehaus/164233723594776" target="_blank" class="social-icon" title="Facebook">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+        <!-- Copyright -->
+        <div class="footer-bottom">
+          <p>&copy; 2026 Kaffeehaus Riquet. Entwickelt von Elena Lehmann. Alle Rechte vorbehalten.</p>
+        </div>
+      </div>
+
+      <!-- Modal für Dankesnachricht -->
+      <div id="contactSuccessConfirmation" class="contact-modal">
+        <div class="contact-modal-content">
+          <span class="close-btn">&times;</span>
+          <h2>Danke!</h2>
+          <p>Ihre Nachricht wurde versendet.</p>
+          <button id="closeModalBtn" class="close-modal-btn">OK</button>
+        </div>
+      </div>
+
+      <!-- Modal für Tischreservierung -->
+      <div id="reservationModal" class="reservation-modal">
+        <div class="reservation-modal-content">
+          <span class="reservation-close-btn">&times;</span>
+          <h2>Tischreservierung</h2>
+          <div id="reservationFormErrors" class="reservation-errors" style="display: none; background-color: #f8d7da; color: #721c24; padding: 12px; border-radius: 4px; margin-bottom: 15px; border: 1px solid #f5c6cb; min-height: 20px; font-size: 13px;"></div>
+          <form id="reservationFormWrapper" class="reservation-form" action="https://formspree.io/f/mnjozpep" method="POST">
+            <div class="form-group">
+              <label for="surname">Nachname</label>
+              <input type="text" id="surname" name="surname" placeholder="Ihr Nachname" required />
+            </div>
+            
+            <div class="form-group">
+              <label for="date">Datum</label>
+              <input type="date" id="date" name="date" required />
+            </div>
+            
+            <div class="form-group">
+              <label for="guests">Personenzahl</label>
+              <input type="number" id="guests" name="guests" min="2" max="20" placeholder="2-20 Personen" required />
+            </div>
+            
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="timeFrom">Von (Uhrzeit)</label>
+                <input type="time" id="timeFrom" name="timeFrom" required />
+              </div>
+              <div class="form-group">
+                <label for="timeTo">Bis (Uhrzeit)</label>
+                <input type="time" id="timeTo" name="timeTo" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="reservation-email" name="email">E-Mail</label>
+              <input type="email" id="reservation-email" name="email" placeholder="Ihre E-Mail" required />
+            </div>
+
+            <button type="submit" class="reservation-submit-btn">Anfragen</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Modal für Reservierungs-Bestätigung -->
+      <div id="reservationSuccessConfirmation" class="reservation-modal">
+        <div class="reservation-modal-content">
+          <span class="reservation-confirm-close-btn">&times;</span>
+          <h2>Vielen Dank!</h2>
+          <p>Ihre Reservierungsanfrage wurde versendet.</p>
+          <button id="closeReservationConfirmBtn" class="reservation-submit-btn">OK</button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Lightbox für Videos -->
+    <div id="videoLightbox" class="video-lightbox">
+      <div class="lightbox-content">
+        <span class="lightbox-close">&times;</span>
+        <video id="lightboxVideo" controls>
+          <source src="" type="video/mp4">
+          Ihr Browser unterstützt Videos nicht.
+        </video>
+      </div>
+    </div>
+
+    <!-- Timeline Modal -->
+    <div id="timelineModal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h3 id="modalTitle"></h3>
+        <img id="modalImage" alt="" />
+        <p id="modalText"></p>
+        <div class="modal-buttons">
+          <button id="speakBtn">
+            <img src="assets/play-taste.png" alt="play" />
+          </button>
+          <button id="stopSpeakBtn">
+            <img src="assets/stop-square-button.png" alt="stop" />
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // ===== DOM ELEMENTS =====
+      const modal = document.getElementById("timelineModal");
+      const closeBtn = document.querySelector(".close");
+      const modalTitle = document.getElementById("modalTitle");
+      const modalText = document.getElementById("modalText");
+      const modalImage = document.getElementById("modalImage");
+      const speakBtn = document.getElementById("speakBtn");
+      const stopSpeakBtn = document.getElementById("stopSpeakBtn");
+      const hamburgerBtn = document.getElementById("hamburgerBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+      const mobileNavLinks = document.querySelectorAll(".mobile-nav-link");
+      const videoLightbox = document.getElementById("videoLightbox");
+      const lightboxVideo = document.getElementById("lightboxVideo");
+      const lightboxClose = document.querySelector(".lightbox-close");
+
+      // ===== STATE VARIABLES =====
+      let audio = null;
+
+      // ===== SCROLLYTELLING INITIALIZATION =====
+      function initializeScrollytelling() {
+        const triggerBoxes = document.querySelectorAll(".trigger-box");
+        const progressDots = document.querySelectorAll(".progress-dot");
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              const box = entry.target;
+              const step = box.dataset.step;
+              triggerBoxes.forEach((b) => b.classList.remove("active"));
+              box.classList.add("active");
+              progressDots.forEach((dot) => dot.classList.remove("active"));
+              const activeDot = document.querySelector(`.progress-dot[data-step="${step}"]`);
+              if (activeDot) activeDot.classList.add("active");
+            }
+          });
+        }, { threshold: 0.3 });
+        triggerBoxes.forEach((box) => observer.observe(box));
+        progressDots.forEach((dot) => {
+          dot.addEventListener("click", () => {
+            const step = dot.dataset.step;
+            const targetBox = document.querySelector(`.trigger-box[data-step="${step}"]`);
+            if (targetBox) targetBox.scrollIntoView({ behavior: "smooth", block: "center" });
+          });
+        });
+
+        // Navigation für Mobile: Pfeile oben/unten
+        function navigatePeriod(direction) {
+          const progressIndicators = document.querySelector(".progress-indicators");
+          const allTriggerBoxes = Array.from(triggerBoxes);
+          
+          // Finde aktuelle Periode
+          const currentActive = document.querySelector(".trigger-box.active");
+          let currentIndex = allTriggerBoxes.indexOf(currentActive);
+          
+          // Nächste oder vorherige Periode
+          let nextIndex = currentIndex + direction;
+          
+          // Grenzen beachten
+          if (nextIndex >= 0 && nextIndex < allTriggerBoxes.length) {
+            const nextBox = allTriggerBoxes[nextIndex];
+            nextBox.scrollIntoView({ behavior: "smooth", block: "center" });
+          }
+        }
+
+        // Pfeile klickbar machen
+        const progressIndicators = document.querySelector(".progress-indicators");
+        if (progressIndicators) {
+          // Oberer Pfeil (nach oben navigieren)
+          progressIndicators.addEventListener("mousedown", (e) => {
+            const rect = progressIndicators.getBoundingClientRect();
+            if (e.clientY < rect.top + 50) {
+              navigatePeriod(-1);
+            }
+          });
+
+          // Unterer Pfeil (nach unten navigieren)
+          progressIndicators.addEventListener("mousedown", (e) => {
+            const rect = progressIndicators.getBoundingClientRect();
+            if (e.clientY > rect.bottom - 50) {
+              navigatePeriod(1);
+            }
+          });
+        }
+      }
+
+      function initializeProgressIndicators() {
+        const progressIndicators = document.querySelector(".progress-indicators");
+        const scrollTriggerContainer = document.querySelector(".scroll-trigger-container");
+        if (!progressIndicators || !scrollTriggerContainer) return;
+        progressIndicators.style.opacity = "0";
+        progressIndicators.style.pointerEvents = "none";
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              progressIndicators.style.opacity = "1";
+              progressIndicators.style.pointerEvents = "auto";
+              progressIndicators.style.transition = "opacity 0.6s ease";
+            } else {
+              progressIndicators.style.opacity = "0";
+              progressIndicators.style.pointerEvents = "none";
+            }
+          });
+        }, { threshold: 0.1 });
+        observer.observe(scrollTriggerContainer);
+      }
+
+      // ===== MODAL FUNCTIONS =====
+      function closeModal() {
+        if (modal) modal.style.display = "none";
+        if (audio) {
+          audio.pause();
+          audio.currentTime = 0;
+          audio = null;
+        }
+        speechSynthesis.cancel();
+      }
+
+      if (closeBtn) closeBtn.addEventListener("click", closeModal);
+      window.addEventListener("click", (e) => {
+        if (e.target === modal) closeModal();
+      });
+
+      if (speakBtn) {
+        speakBtn.addEventListener("click", () => {
+          speechSynthesis.cancel();
+          const utterance = new SpeechSynthesisUtterance(modalText.textContent);
+          utterance.lang = "de-DE";
+          speechSynthesis.speak(utterance);
+        });
+      }
+
+      if (stopSpeakBtn) {
+        stopSpeakBtn.addEventListener("click", () => {
+          speechSynthesis.cancel();
+        });
+      }
+
+      // ===== MOBILE MENU =====
+      if (hamburgerBtn) {
+        hamburgerBtn.addEventListener("click", () => {
+          mobileMenu.classList.toggle("active");
+          hamburgerBtn.classList.toggle("active");
+        });
+      }
+
+      mobileNavLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileMenu.classList.remove("active");
+          hamburgerBtn.classList.remove("active");
+        });
+      });
+
+      window.addEventListener("scroll", () => {
+        const navbar = document.querySelector(".navbar");
+        if (window.scrollY > 10) {
+          navbar.classList.add("navbar-scrolled");
+        } else {
+          navbar.classList.remove("navbar-scrolled");
+        }
+      });
+
+      // ===== CAROUSEL GALERIE =====
+      let currentSlide = 0;
+      const slides = document.querySelectorAll(".carousel-slide");
+      const dots = document.querySelectorAll(".carousel-dot");
+      const carouselPrev = document.getElementById("carouselPrev");
+      const carouselNext = document.getElementById("carouselNext");
+
+      function showSlide(n) {
+        currentSlide = (n + slides.length) % slides.length;
+
+        slides.forEach((slide) => slide.classList.remove("active"));
+        dots.forEach((dot) => dot.classList.remove("active"));
+
+        slides[currentSlide].classList.add("active");
+        dots[currentSlide].classList.add("active");
+      }
+
+      function nextSlide() {
+        showSlide(currentSlide + 1);
+      }
+
+      function prevSlide() {
+        showSlide(currentSlide - 1);
+      }
+
+      if (carouselPrev) carouselPrev.addEventListener("click", prevSlide);
+      if (carouselNext) carouselNext.addEventListener("click", nextSlide);
+
+      dots.forEach((dot) => {
+        dot.addEventListener("click", () => {
+          showSlide(parseInt(dot.dataset.slide));
+        });
+      });
+
+      // Auto-Carousel alle 5 Sekunden
+      setInterval(() => {
+        nextSlide();
+      }, 5000);
+
+      // ===== VIDEO LIGHTBOX =====
+      function openVideoLightbox(videoSrc) {
+        lightboxVideo.src = videoSrc;
+        videoLightbox.classList.add("active");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeVideoLightbox() {
+        if (videoLightbox) videoLightbox.classList.remove("active");
+        if (lightboxVideo) {
+          lightboxVideo.pause();
+          lightboxVideo.currentTime = 0;
+        }
+        document.body.style.overflow = "auto";
+      }
+
+      if (lightboxClose) lightboxClose.addEventListener("click", closeVideoLightbox);
+      if (videoLightbox) {
+        videoLightbox.addEventListener("click", (e) => {
+          if (e.target === videoLightbox) closeVideoLightbox();
+        });
+      }
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && videoLightbox?.classList.contains("active")) {
+          closeVideoLightbox();
+        }
+      });
+
+      // ===== SCROLL EFFECTS =====
+      function initScrollEffects() {
+        const triggerImages = document.querySelectorAll(".trigger-image");
+        const observerOptions = {
+          threshold: 0.3,
+          rootMargin: "0px 0px -50px 0px"
+        };
+        const imageObserver = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              const img = entry.target;
+              img.style.animation = "imageScrollIn 0.8s ease forwards";
+              setTimeout(() => {
+                img.style.animation = "none";
+              }, 800);
+            }
+          });
+        }, observerOptions);
+        triggerImages.forEach((img) => imageObserver.observe(img));
+      }
+
+      // ===== HORIZONTAL SCROLL GALLERY =====
+      function initHorizontalGalleryScroll() {
+        console.log("initHorizontalGalleryScroll called");
+        const gallery = document.getElementById("specialGalleryScroll");
+        
+        if (!gallery) {
+          console.log("Gallery nicht gefunden");
+          return;
+        }
+
+        gallery.scrollLeft = 0;
+        let galleryStartY = 0;
+        let isGalleryActive = false;
+        let lastScrollY = 0;
+        let previousScrollY = 0;
+
+        window.addEventListener("scroll", () => {
+          const rect = gallery.getBoundingClientRect();
+          const windowHeight = window.innerHeight;
+          
+          // Prüfe ob Gallery komplett im Viewport sichtbar ist
+          const galleryFullyVisible = rect.top >= 0 && rect.bottom <= windowHeight;
+          
+          if (!galleryFullyVisible) {
+            isGalleryActive = false;
+            previousScrollY = window.scrollY;
+            return;
+          }
+
+          // Gallery ist vollständig sichtbar
+          const totalWidth = gallery.scrollWidth - gallery.offsetWidth;
+          const scrollY = window.scrollY;
+          
+          // Berechne Scroll-Richtung: nach unten = 1, nach oben = -1
+          const scrollDirection = scrollY > previousScrollY ? 1 : (scrollY < previousScrollY ? -1 : 0);
+          previousScrollY = scrollY;
+          
+          // Berechne wie viel Scroll zum Durchscrolln der Gallery nötig ist
+          if (!isGalleryActive) {
+            galleryStartY = scrollY;
+            isGalleryActive = true;
+          }
+          
+          // Wie viel wurde seit Gallery-Start gescrollt?
+          const scrolledSinceGalleryStart = scrollY - galleryStartY;
+          
+          // Wie viel braucht man zum kompletten Durchscrolln? 
+          // Je höher die Zahl, desto langsamer scrollt die Gallery
+          const scrollNeeded = windowHeight * 3;
+          
+          // Fortschritt (0 bis 1)
+          const progress = Math.min(1, Math.abs(scrolledSinceGalleryStart) / scrollNeeded);
+          
+          // Berechne Gallery scroll mit Richtung
+          const galleryScroll = progress * totalWidth * scrollDirection;
+          gallery.scrollLeft = Math.max(0, Math.min(galleryScroll, totalWidth));
+          
+          console.log("Direction:", scrollDirection, "Progress:", progress, "Gallery scroll:", gallery.scrollLeft);
+          
+          // Wenn Gallery noch nicht fertig, halte Seite-Scroll
+          if (progress < 1) {
+            lastScrollY = scrollY;
+            // Verhindere weiteres Scrollen
+            document.documentElement.scrollTop = lastScrollY;
+            document.body.scrollTop = lastScrollY;
+          }
+        });
+      }
+
+      // ===== TIMELINE VIDEO PLAYER =====
+      function toggleVideoPlayPause(video) {
+        const button = video.closest('.video-player-wrapper').querySelector('.timeline-play-btn');
+        
+        if (video.paused) {
+          video.play();
+          if (button) {
+            button.textContent = '⏸';
+            button.style.backgroundColor = 'rgba(182, 69, 44, 0.9)';
+            button.classList.add('playing');
+          }
+        } else {
+          video.pause();
+          if (button) {
+            button.textContent = '▶';
+            button.style.backgroundColor = 'rgba(182, 69, 44, 0.8)';
+            button.classList.remove('playing');
+          }
+        }
+      }
+
+      // Add play/pause event listeners to videos
+      function setupTimelineVideoEventListeners() {
+        const timelineVideos = document.querySelectorAll('.timeline-video, .social-video');
+        const timelinePlayButtons = document.querySelectorAll('.timeline-play-btn');
+        
+        timelineVideos.forEach(video => {
+          // Click on video to toggle play/pause
+          video.addEventListener('click', () => {
+            toggleVideoPlayPause(video);
+          });
+          
+          const button = video.closest('.video-player-wrapper').querySelector('.timeline-play-btn');
+          
+          video.addEventListener('play', () => {
+            if (button) button.classList.add('playing');
+          });
+          
+          video.addEventListener('pause', () => {
+            if (button) button.classList.remove('playing');
+          });
+        });
+        
+        // Add click listeners to play buttons
+        timelinePlayButtons.forEach(button => {
+          button.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const video = button.closest('.video-player-wrapper').querySelector('video');
+            if (video) {
+              toggleVideoPlayPause(video);
+            }
+          });
+        });
+      }
+
+      // ===== TIMELINE VIDEO SEQUENCE AUTOPLAY =====
+      function initTimelineVideoSequence() {
+        const timelineVideos = [
+          document.querySelector('.timeline-video-1'),
+          document.querySelector('.timeline-video-2'),
+          document.querySelector('.timeline-video-3')
+        ];
+
+        // Setup video event listeners for play/pause state
+        setupTimelineVideoEventListeners();
+
+        // Carousel für Timeline Videos
+        const timelineVideoItems = document.querySelectorAll('.trigger-box[data-step="6"] .timeline-video-item');
+        const prevBtn = document.querySelector('.timeline-carousel-prev');
+        const nextBtn = document.querySelector('.timeline-carousel-next');
+        let currentVideoIndex = 0;
+
+        if (timelineVideoItems.length > 0) {
+          // Set first video as visible (opacity: 1)
+          timelineVideoItems[0].style.opacity = '1';
+          
+          // Function to update carousel display
+          function updateCarousel() {
+            // Pause all videos except the current one
+            timelineVideos.forEach((video, index) => {
+              if (video) {
+                if (index !== currentVideoIndex) {
+                  video.pause();
+                  const button = video.closest('.video-player-wrapper').querySelector('.timeline-play-btn');
+                  if (button) {
+                    button.textContent = '▶';
+                    button.style.backgroundColor = 'rgba(182, 69, 44, 0.8)';
+                    button.classList.remove('playing');
+                  }
+                }
+              }
+            });
+            
+            // Update visibility and pointer events
+            timelineVideoItems.forEach((item, index) => {
+              const video = item.querySelector('video');
+              if (index === currentVideoIndex) {
+                item.style.opacity = '1';
+                item.style.pointerEvents = 'auto';
+                if (video) video.style.pointerEvents = 'auto';
+              } else {
+                item.style.opacity = '0';
+                item.style.pointerEvents = 'none';
+                if (video) video.style.pointerEvents = 'none';
+              }
+            });
+          }
+
+          // Previous button click
+          if (prevBtn) {
+            prevBtn.addEventListener('click', () => {
+              currentVideoIndex = (currentVideoIndex - 1 + timelineVideoItems.length) % timelineVideoItems.length;
+              updateCarousel();
+            });
+          }
+
+          // Next button click
+          if (nextBtn) {
+            nextBtn.addEventListener('click', () => {
+              currentVideoIndex = (currentVideoIndex + 1) % timelineVideoItems.length;
+              updateCarousel();
+            });
+          }
+
+          // Keyboard Navigation (Arrow keys)
+          document.addEventListener('keydown', (e) => {
+            const trigger = document.querySelector('.trigger-box[data-step="6"]');
+            if (!trigger) return;
+            
+            const rect = trigger.getBoundingClientRect();
+            const isInViewport = rect.top < window.innerHeight && rect.bottom > 0;
+            
+            if (isInViewport) {
+              if (e.key === 'ArrowLeft') {
+                currentVideoIndex = (currentVideoIndex - 1 + timelineVideoItems.length) % timelineVideoItems.length;
+                updateCarousel();
+              } else if (e.key === 'ArrowRight') {
+                currentVideoIndex = (currentVideoIndex + 1) % timelineVideoItems.length;
+                updateCarousel();
+              }
+            }
+          });
+
+          // Handle video end - play next video
+          timelineVideos.forEach((video, index) => {
+            if (video) {
+              video.addEventListener('ended', () => {
+                // Auto-advance to next video on end
+                if (index === currentVideoIndex) {
+                  currentVideoIndex = (currentVideoIndex + 1) % timelineVideoItems.length;
+                  updateCarousel();
+                  // Auto-play next video
+                  const nextVideo = timelineVideos[currentVideoIndex];
+                  if (nextVideo) {
+                    nextVideo.currentTime = 0;
+                    nextVideo.play();
+                    const button = nextVideo.closest('.video-player-wrapper').querySelector('.timeline-play-btn');
+                    if (button) {
+                      button.textContent = '⏸';
+                      button.style.backgroundColor = 'rgba(182, 69, 44, 0.9)';
+                      button.classList.add('playing');
+                    }
+                  }
+                }
+              });
+            }
+          });
+        }
+
+        // Intersection Observer disabled - no autoplay
+        // Videos only play when user clicks play button
+      }
+
+      // ===== MODERN PODCAST PLAYER =====
+      // ===== VIDEO SLIDER FUNCTIONS =====
+      let currentVideoIndex = 0;
+      let videoSlider = null;
+      let videoItems = [];
+      let videoDots = [];
+
+      function updateVideoSlider() {
+        const offset = -currentVideoIndex * 33.333; // Shift by one item width (33.333%)
+        if (videoSlider) {
+          videoSlider.style.transform = `translateX(${offset}%)`;
+        }
+        
+        // Update dots
+        videoDots.forEach((dot, index) => {
+          dot.classList.toggle('active', index === currentVideoIndex);
+        });
+      }
+
+      function initializeVideoSlider() {
+        videoSlider = document.querySelector('.video-slider');
+        videoItems = document.querySelectorAll('.video-slider-wrapper .video-item');
+        videoDots = document.querySelectorAll('.video-dot');
+        console.log(`Video Slider Initialized: ${videoItems.length} items found`);
+        updateVideoSlider();
+      }
+
+      function slideVideos(direction) {
+        currentVideoIndex += direction;
+        const maxIndex = videoItems.length - 3; // 4 videos - 3 visible = max index 1
+        
+        // Loop carousel
+        if (currentVideoIndex > maxIndex) {
+          currentVideoIndex = 0; // Zum Anfang springen
+        } else if (currentVideoIndex < 0) {
+          currentVideoIndex = maxIndex; // Zum Ende springen
+        }
+        console.log(`Slide: currentIndex=${currentVideoIndex}, maxIndex=${maxIndex}`);
+        updateVideoSlider();
+      }
+
+      function currentVideoSlide(index) {
+        const maxIndex = videoItems.length - 3;
+        currentVideoIndex = Math.min(index, maxIndex);
+        console.log(`Dot clicked: index=${index}, set to ${currentVideoIndex}, maxIndex=${maxIndex}`);
+        updateVideoSlider();
+      }
+
+      function toggleAudio(button) {
+        const customPlayer = button.closest('.custom-player');
+        const audio = customPlayer.querySelector('audio');
+        const progressBar = customPlayer.querySelector('.progress-bar');
+        const timeDisplay = customPlayer.querySelector('.player-time');
+        
+        if (audio.paused) {
+          audio.play();
+          button.classList.add('playing');
+        } else {
+          audio.pause();
+          button.classList.remove('playing');
+        }
+        
+        // Update progress bar
+        audio.addEventListener('timeupdate', () => {
+          const percent = (audio.currentTime / audio.duration) * 100;
+          progressBar.style.width = percent + '%';
+          
+          // Format remaining time display
+          const remainingTime = audio.duration - audio.currentTime;
+          const minutes = Math.floor(remainingTime / 60);
+          const seconds = Math.floor(remainingTime % 60);
+          timeDisplay.textContent = minutes + ':' + (seconds < 10 ? '0' : '') + seconds;
+        });
+        
+        // Handle audio end
+        audio.addEventListener('ended', () => {
+          button.classList.remove('playing');
+          progressBar.style.width = '0%';
+          timeDisplay.textContent = '0:00';
+        });
+        
+        // Display initial duration on load
+        audio.addEventListener('loadedmetadata', () => {
+          const minutes = Math.floor(audio.duration / 60);
+          const seconds = Math.floor(audio.duration % 60);
+          timeDisplay.textContent = minutes + ':' + (seconds < 10 ? '0' : '') + seconds;
+        });
+      }
+
+      // Click on progress bar to seek
+      document.addEventListener('click', (e) => {
+        if (e.target.closest('.player-progress')) {
+          const playerProgress = e.target.closest('.player-progress');
+          const customPlayer = playerProgress.closest('.custom-player');
+          const audio = customPlayer.querySelector('audio');
+          const rect = playerProgress.getBoundingClientRect();
+          const percent = (e.clientX - rect.left) / rect.width;
+          audio.currentTime = percent * audio.duration;
+        }
+      });
+
+      // ===== SET VIDEO POSTER FRAME =====
+      function setVideoPosterFrame(videoSelector, timeInSeconds) {
+        const video = document.querySelector(videoSelector);
+        if (video) {
+          video.addEventListener('loadedmetadata', () => {
+            video.currentTime = timeInSeconds;
+          });
+        }
+      }
+
+      // ===== GLOBAL MEDIA CONTROL - Only one audio/video at a time =====
+      function initGlobalMediaControl() {
+        // Get all audio and video elements
+        const allAudios = document.querySelectorAll('audio');
+        const allVideos = document.querySelectorAll('video');
+        
+        // Handle video play events
+        allVideos.forEach(video => {
+          video.addEventListener('play', () => {
+            // Pause all other videos
+            allVideos.forEach(v => {
+              if (v !== video) {
+                v.pause();
+              }
+            });
+            // Pause all audio and update their buttons
+            allAudios.forEach(audio => {
+              audio.pause();
+              const customPlayer = audio.closest('.custom-player');
+              if (customPlayer) {
+                const playBtn = customPlayer.querySelector('.play-button');
+                if (playBtn) {
+                  playBtn.classList.remove('playing');
+                }
+              }
+            });
+          });
+        });
+        
+        // Handle audio play events
+        allAudios.forEach(audio => {
+          audio.addEventListener('play', () => {
+            // Pause all other audios and update their buttons
+            allAudios.forEach(a => {
+              if (a !== audio) {
+                a.pause();
+                const customPlayer = a.closest('.custom-player');
+                if (customPlayer) {
+                  const playBtn = customPlayer.querySelector('.play-button');
+                  if (playBtn) {
+                    playBtn.classList.remove('playing');
+                  }
+                }
+              }
+            });
+            // Pause all videos
+            allVideos.forEach(video => {
+              video.pause();
+            });
+          });
+        });
+      }
+
+      function initTimelineAccordion() {
+        const accordionBtn = document.getElementById('timelineAccordion');
+        if (!accordionBtn) return;
+        
+        const accordionWrapper = accordionBtn.closest('.timeline-accordion-wrapper');
+        if (!accordionWrapper) return;
+        
+        accordionBtn.addEventListener('click', function() {
+          accordionWrapper.classList.toggle('active');
+        });
+      }
+
+      // ===== INITIALIZATION ON DOM READY =====
+      document.addEventListener("DOMContentLoaded", () => {
+        initializeScrollytelling();
+        initializeProgressIndicators();
+        initScrollEffects();
+        initHorizontalGalleryScroll();
+        initializeVideoSlider();
+        initTimelineVideoSequence();
+        initGlobalMediaControl();
+        initTimelineAccordion();
+        
+        // Set poster frames for videos
+        setVideoPosterFrame('.social-video-2', 2);
+        
+        // Display initial duration for all audio players
+        document.querySelectorAll('.custom-player audio').forEach(audio => {
+          const customPlayer = audio.closest('.custom-player');
+          const timeDisplay = customPlayer.querySelector('.player-time');
+          
+          audio.addEventListener('loadedmetadata', () => {
+            const minutes = Math.floor(audio.duration / 60);
+            const seconds = Math.floor(audio.duration % 60);
+            timeDisplay.textContent = minutes + ':' + (seconds < 10 ? '0' : '') + seconds;
+          });
+          
+          // If metadata is already loaded, update immediately
+          if (audio.duration) {
+            const minutes = Math.floor(audio.duration / 60);
+            const seconds = Math.floor(audio.duration % 60);
+            timeDisplay.textContent = minutes + ':' + (seconds < 10 ? '0' : '') + seconds;
+          }
+        });
+      });
+
+      // Horizontal Scrollytelling for Instagram Gallery
+      const instaWrapper = document.querySelector('.insta-wrapper');
+      let isScrollingGallery = false;
+
+      window.addEventListener('wheel', (e) => {
+        if (!instaWrapper) return;
+
+        const rect = instaWrapper.getBoundingClientRect();
+        const isInViewport = rect.top < window.innerHeight && rect.bottom > 0;
+
+        if (isInViewport) {
+          const isAtEnd = instaWrapper.scrollLeft + instaWrapper.clientWidth >= instaWrapper.scrollWidth - 10;
+          const isAtStart = instaWrapper.scrollLeft <= 10;
+
+          // Scroll down and not at end - scroll gallery
+          if (e.deltaY > 0 && !isAtEnd) {
+            e.preventDefault();
+            instaWrapper.scrollLeft += e.deltaY;
+          }
+          // Scroll up and not at start - scroll gallery
+          else if (e.deltaY < 0 && !isAtStart) {
+            e.preventDefault();
+            instaWrapper.scrollLeft += e.deltaY;
+          }
+          // At start and scroll up - allow page scroll
+          // At end and scroll down - allow page scroll
+        }
+      }, { passive: false });
+
+      // Keyboard scrolling
+      window.addEventListener('keydown', (e) => {
+        if (!instaWrapper) return;
+
+        const rect = instaWrapper.getBoundingClientRect();
+        const isInViewport = rect.top < window.innerHeight && rect.bottom > 0;
+
+        if (isInViewport && (e.key === 'ArrowDown' || e.key === 'ArrowUp')) {
+          const isAtEnd = instaWrapper.scrollLeft + instaWrapper.clientWidth >= instaWrapper.scrollWidth - 10;
+          const isAtStart = instaWrapper.scrollLeft <= 10;
+          const scrollAmount = 100;
+
+          // Arrow down and not at end - scroll gallery
+          if (e.key === 'ArrowDown' && !isAtEnd) {
+            e.preventDefault();
+            instaWrapper.scrollLeft += scrollAmount;
+          }
+          // Arrow up and not at start - scroll gallery
+          else if (e.key === 'ArrowUp' && !isAtStart) {
+            e.preventDefault();
+            instaWrapper.scrollLeft -= scrollAmount;
+          }
+          // At edges - allow page scroll (don't preventDefault)
+        }
+      });
+
+      // Touch scrolling for mobile
+      let touchStartX = 0;
+      let touchStartY = 0;
+
+      instaWrapper.addEventListener('touchstart', (e) => {
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+      });
+
+      instaWrapper.addEventListener('touchmove', (e) => {
+        const touchEndX = e.touches[0].clientX;
+        const touchEndY = e.touches[0].clientY;
+        const diffY = Math.abs(touchEndY - touchStartY);
+        const diffX = Math.abs(touchEndX - touchStartX);
+
+        // Check if gallery is in viewport
+        const rect = instaWrapper.getBoundingClientRect();
+        const isInViewport = rect.top < window.innerHeight && rect.bottom > 0;
+        
+        if (!isInViewport) return;
+
+        // If vertical scroll is greater than horizontal - scroll gallery horizontally
+        if (diffY > diffX) {
+          const isAtEnd = instaWrapper.scrollLeft + instaWrapper.clientWidth >= instaWrapper.scrollWidth - 10;
+          const isAtStart = instaWrapper.scrollLeft <= 10;
+          const scrollDelta = touchEndY - touchStartY;
+
+          // Scroll down (negative scrollDelta) and not at end - scroll gallery right
+          if (scrollDelta < 0 && !isAtEnd) {
+            e.preventDefault();
+            instaWrapper.scrollLeft += Math.abs(scrollDelta);
+          }
+          // Scroll up (positive scrollDelta) and not at start - scroll gallery left
+          else if (scrollDelta > 0 && !isAtStart) {
+            e.preventDefault();
+            instaWrapper.scrollLeft -= Math.abs(scrollDelta);
+          }
+          // At edges - allow page scroll
+        }
+        // If horizontal scroll - allow gallery to scroll naturally
+      });
+    </script>
+
+    <!-- Instagram Embed Script (Alternative für einzelne Posts) -->
+    <script async src="https://www.instagram.com/embed.js"></script>
+
+    <!-- Contact Form Script -->
+    <script>
+      // Validierungsfunktion für Kontaktformular
+      function validateContactForm() {
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const message = document.getElementById('message').value.trim();
+        
+        const errors = [];
+        
+        // Name validieren
+        if (!name) {
+          errors.push('Bitte geben Sie Ihren Namen ein.');
+        } else if (name.length < 2) {
+          errors.push('Name muss mindestens 2 Zeichen lang sein.');
+        }
+        
+        // Email validieren
+        if (!email) {
+          errors.push('Bitte geben Sie Ihre E-Mail ein.');
+        } else {
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!emailRegex.test(email)) {
+            errors.push('Bitte geben Sie eine gültige E-Mail ein.');
+          }
+        }
+        
+        // Nachricht validieren
+        if (!message) {
+          errors.push('Bitte geben Sie eine Nachricht ein.');
+        } else if (message.length < 10) {
+          errors.push('Nachricht muss mindestens 10 Zeichen lang sein.');
+        }
+        
+        return { valid: errors.length === 0, errors };
+      }
+      
+      // Fehlermeldungen für Kontaktformular anzeigen
+      function displayContactErrors(errors) {
+        const errorContainer = document.getElementById('contactFormErrors');
+        if (errors.length === 0) {
+          errorContainer.style.display = 'none';
+          errorContainer.innerHTML = '';
+          return;
+        }
+        
+        const errorHTML = '<strong>⚠️ Fehler:</strong><ul style="margin: 4px 0 0 20px; padding: 0;">' + 
+          errors.map(error => '<li style="margin: 2px 0;">' + error + '</li>').join('') + 
+          '</ul>';
+        
+        errorContainer.innerHTML = errorHTML;
+        errorContainer.style.display = 'block';
+      }
+      
+      // Echtzeit-Validierung für Kontaktformular: Validiere nur wenn Nutzer ein Feld verlässt
+      const contactInputs = document.querySelectorAll('#contactFormWrapper input, #contactFormWrapper textarea');
+      contactInputs.forEach(input => {
+        input.addEventListener('blur', function() {
+          const validation = validateContactForm();
+          displayContactErrors(validation.errors);
+        });
+      });
+      
+      // Kontaktformular Event Listener
+      const contactFormWrapper = document.getElementById('contactFormWrapper');
+      const contactSuccessConfirmation = document.getElementById('contactSuccessConfirmation');
+      const contactCloseBtn = document.querySelector('.close-btn');
+      const closeModalBtn = document.getElementById('closeModalBtn');
+
+      contactFormWrapper.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        // Validierung durchführen
+        const validation = validateContactForm();
+        if (!validation.valid) {
+          displayContactErrors(validation.errors);
+          return;
+        }
+        
+        // Fehler verstecken wenn Validierung erfolgreich
+        displayContactErrors([]);
+        
+        // Form Daten sammeln
+        const formData = new FormData(contactFormWrapper);
+        
+        // AJAX Request zu Formspree (verhindert Umleitung)
+        fetch('https://formspree.io/f/mnjozpep', {
+          method: 'POST',
+          body: formData,
+          headers: {
+            'Accept': 'application/json'
+          }
+        })
+        .then(response => {
+          if (response.ok) {
+            // Zeige Modal statt Umleitung
+            contactSuccessConfirmation.style.display = 'block';
+            contactFormWrapper.reset();
+          } else {
+            alert('Es gab einen Fehler. Bitte versuchen Sie es später erneut.');
+          }
+        })
+        .catch(error => {
+          console.error('Fehler:', error);
+          alert('Verbindungsfehler. Bitte überprüfen Sie Ihre Internetverbindung.');
+        });
+      });
+
+      // Modal schließen beim X-Button
+      contactCloseBtn.addEventListener('click', function() {
+        contactSuccessConfirmation.style.display = 'none';
+      });
+
+      // Modal schließen beim OK-Button
+      closeModalBtn.addEventListener('click', function() {
+        contactSuccessConfirmation.style.display = 'none';
+      });
+
+      // Modal schließen bei Klick außerhalb des Inhalts
+      window.addEventListener('click', function(e) {
+        if (e.target === contactSuccessConfirmation) {
+          contactSuccessConfirmation.style.display = 'none';
+        }
+      });
+
+      // ===== RESERVATION FORM SCRIPT =====
+      const reservationModal = document.getElementById('reservationModal');
+      const reservationSuccessConfirmation = document.getElementById('reservationSuccessConfirmation');
+      const reservationFormWrapper = document.getElementById('reservationFormWrapper');
+      const reservationCloseBtn = document.querySelector('.reservation-close-btn');
+      const reservationConfirmCloseBtn = document.querySelector('.reservation-confirm-close-btn');
+      const closeReservationConfirmBtn = document.getElementById('closeReservationConfirmBtn');
+
+      // Reservierungs-Modal öffnen
+      function openReservationModal() {
+        reservationModal.style.display = 'block';
+        displayErrors([]);
+        
+        // Setze min-Datum auf heute (verhindert Vergangenheit)
+        const dateInput = document.getElementById('date');
+        const today = new Date().toISOString().split('T')[0];
+        dateInput.min = today;
+      }
+
+      // Reservierungs-Modal schließen
+      function closeReservationModal() {
+        reservationModal.style.display = 'none';
+      }
+
+      // Reservierungs-Bestätigungs-Modal schließen
+      function closeReservationConfirmModal() {
+        reservationSuccessConfirmation.style.display = 'none';
+      }
+
+      // Buttons für Modal öffnen - Nav & Footer
+      const navReserveBtn = document.querySelector('a[href="#reservation"]');
+      const footerReserveBtn = document.querySelector('.about-location-btn');
+
+      if (navReserveBtn) {
+        navReserveBtn.addEventListener('click', function(e) {
+          e.preventDefault();
+          openReservationModal();
+        });
+      }
+
+      if (footerReserveBtn) {
+        footerReserveBtn.addEventListener('click', function(e) {
+          e.preventDefault();
+          openReservationModal();
+          displayErrors([]);
+        });
+      }
+
+      // Fehlermeldungen anzeigen
+      function displayErrors(errors) {
+        const errorContainer = document.getElementById('reservationFormErrors');
+        if (errors.length === 0) {
+          errorContainer.style.display = 'none';
+          errorContainer.innerHTML = '';
+          return;
+        }
+        
+        const errorHTML = '<strong>⚠️ Bitte beheben Sie folgende Fehler:</strong><ul style="margin: 8px 0 0 20px; padding: 0;">' + 
+          errors.map(error => '<li style="margin: 4px 0;">' + error + '</li>').join('') + 
+          '</ul>';
+        
+        errorContainer.innerHTML = errorHTML;
+        errorContainer.style.display = 'block';
+      }
+
+      // Validierungsfunktion für Reservierungsformular
+      function validateReservationForm() {
+        const surname = document.getElementById('surname').value.trim();
+        const date = document.getElementById('date').value;
+        const guests = document.getElementById('guests').value;
+        const timeFrom = document.getElementById('timeFrom').value;
+        const timeTo = document.getElementById('timeTo').value;
+        const email = document.getElementById('reservation-email').value.trim();
+        
+        const errors = [];
+        
+        // 1. PRÜFUNG: Nachname (nicht leer und Mindestlänge)
+        if (!surname) {
+          errors.push('Bitte geben Sie Ihren Nachnamen ein.');
+        } else if (surname.length < 2) {
+          errors.push('Nachname muss mindestens 2 Zeichen lang sein.');
+        }
+        
+        // 2. PRÜFUNG: Datum nicht in Vergangenheit
+        if (!date) {
+          errors.push('Bitte wählen Sie ein Datum.');
+        } else {
+          const selectedDate = new Date(date);
+          const today = new Date();
+          today.setHours(0, 0, 0, 0);
+          
+          if (selectedDate < today) {
+            errors.push('Das Datum darf nicht in der Vergangenheit liegen.');
+          }
+        }
+        
+        // 3. PRÜFUNG: Zeiten nicht leer
+        if (!timeFrom) {
+          errors.push('Bitte geben Sie die Startzeit ein.');
+        }
+        if (!timeTo) {
+          errors.push('Bitte geben Sie die Endzeit ein.');
+        }
+        
+        // 4. PRÜFUNG: Bis-Zeit nicht kleiner als Von-Zeit
+        if (timeFrom && timeTo) {
+          const [fromHour, fromMin] = timeFrom.split(':').map(Number);
+          const [toHour, toMin] = timeTo.split(':').map(Number);
+          const fromMinutes = fromHour * 60 + fromMin;
+          const toMinutes = toHour * 60 + toMin;
+          
+          if (toMinutes < fromMinutes) {
+            errors.push('Die Endzeit darf nicht vor der Startzeit liegen.');
+          }
+          
+          // Zusatz: Mindestdauer (30 Minuten)
+          if (toMinutes === fromMinutes) {
+            errors.push('Bitte wählen Sie einen Zeitraum von mindestens 30 Minuten.');
+          }
+          
+          const duration = toMinutes - fromMinutes;
+          if (duration < 30) {
+            errors.push('Die Reservierung muss mindestens 30 Minuten dauern.');
+          }
+        }
+        
+        // 5. PRÜFUNG: Geschäftszeiten (10:00 - 23:00) mit genauer Zeit
+        if (timeFrom && timeTo) {
+          const [fromHour, fromMin] = timeFrom.split(':').map(Number);
+          const [toHour, toMin] = timeTo.split(':').map(Number);
+          
+          // Von-Zeit muss um 10:00 oder später sein
+          if (fromHour < 10 || (fromHour === 10 && fromMin < 0)) {
+            errors.push('Die früheste Reservierungszeit ist 10:00 Uhr.');
+          }
+          
+          // Bis-Zeit muss vor oder gleich 23:00 sein
+          if (toHour > 23 || (toHour === 23 && toMin > 0)) {
+            errors.push('Die späteste Reservierungszeit ist 23:00 Uhr.');
+          }
+        }
+        
+        // 6. PRÜFUNG: Zukünftige Uhrzeiten bei heutigem Datum mit Mindestvorlauf
+        if (date && timeFrom) {
+          const selectedDate = new Date(date);
+          const today = new Date();
+          today.setHours(0, 0, 0, 0);
+          
+          if (selectedDate.getTime() === today.getTime()) {
+            const now = new Date();
+            const [fromHour, fromMin] = timeFrom.split(':').map(Number);
+            const reservationTime = new Date();
+            reservationTime.setHours(fromHour, fromMin, 0);
+            
+            // Mindestvorlauf: 1 Stunde
+            const minReservationTime = new Date(now.getTime() + 60 * 60 * 1000);
+            
+            if (reservationTime <= minReservationTime) {
+              errors.push('Reservierungen müssen mindestens 1 Stunde im Voraus erfolgen.');
+            }
+          }
+        }
+        
+        // 7. PRÜFUNG: Personenzahl (2-20)
+        if (!guests) {
+          errors.push('Bitte geben Sie die Personenzahl an.');
+        } else {
+          const guestsNum = parseInt(guests, 10);
+          if (isNaN(guestsNum) || guestsNum < 2) {
+            errors.push('Minimum 2 Personen erforderlich.');
+          } else if (guestsNum > 20) {
+            errors.push('Maximum 20 Personen pro Reservierung.');
+          }
+        }
+        
+        // 8. PRÜFUNG: E-Mail-Format validieren
+        if (!email) {
+          errors.push('Bitte geben Sie Ihre E-Mail-Adresse ein.');
+        } else {
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!emailRegex.test(email)) {
+            errors.push('Bitte geben Sie eine gültige E-Mail-Adresse ein.');
+          }
+        }
+        
+        return { valid: errors.length === 0, errors };
+      }
+      
+      // Reservierungsformular absenden
+      reservationFormWrapper.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        // Validierung durchführen
+        const validation = validateReservationForm();
+        
+        if (!validation.valid) {
+          // Zeige Validierungsfehler als Text im Formular
+          displayErrors(validation.errors);
+          return;
+        }
+        
+        // Fehler verstecken wenn Validierung erfolgreich
+        displayErrors([]);
+        
+        // Form Daten sammeln
+        const formData = new FormData(reservationFormWrapper);
+        
+        // AJAX Request zu Formspree (verhindert Umleitung)
+        fetch('https://formspree.io/f/mnjozpep', {
+          method: 'POST',
+          body: formData,
+          headers: {
+            'Accept': 'application/json'
+          }
+        })
+        .then(response => {
+          if (response.ok) {
+            // Schließe das Formular-Modal und zeige Bestätigungs-Modal
+            closeReservationModal();
+            reservationSuccessConfirmation.style.display = 'block';
+            reservationFormWrapper.reset();
+          } else {
+            alert('Es gab einen Fehler. Bitte versuchen Sie es später erneut.');
+          }
+        })
+        .catch(error => {
+          console.error('Fehler:', error);
+          alert('Verbindungsfehler. Bitte überprüfen Sie Ihre Internetverbindung.');
+        });
+      });
+
+      // Reservierungs-Modal X-Button
+      reservationCloseBtn.addEventListener('click', function() {
+        closeReservationModal();
+        displayErrors([]);
+      });
+
+      // Bestätigungs-Modal X-Button
+      reservationConfirmCloseBtn.addEventListener('click', function() {
+        closeReservationConfirmModal();
+      });
+      
+      // Echtzeit-Validierung: Validiere nur wenn Nutzer ein Feld verlässt (blur)
+      const formInputs = document.querySelectorAll('#reservationFormWrapper input');
+      formInputs.forEach(input => {
+        input.addEventListener('blur', function() {
+          const validation = validateReservationForm();
+          displayErrors(validation.errors);
+        });
+      });
+
+      // Bestätigungs-Modal OK-Button
+      closeReservationConfirmBtn.addEventListener('click', function() {
+        closeReservationConfirmModal();
+      });
+
+      // Modals bei Klick außerhalb schließen
+      window.addEventListener('click', function(e) {
+        if (e.target === reservationModal) {
+          closeReservationModal();
+        }
+        if (e.target === reservationSuccessConfirmation) {
+          closeReservationConfirmModal();
+        }
+      });
+    </script>
+  </body>
+</html>
+
