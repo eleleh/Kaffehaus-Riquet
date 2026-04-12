@@ -13,7 +13,7 @@
       rel="stylesheet" />
   </head>
 
-  <body>
+  <body style="opacity: 0; transition: opacity 0.3s ease;">
     <!-- Navbar -->
     <aside class="navbar">
       <ul class="nav-center">
@@ -1296,6 +1296,11 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
 
       // ===== INITIALIZATION ON DOM READY =====
       document.addEventListener("DOMContentLoaded", () => {
+        // ===== CONTENT DELAY +1.5s =====
+        setTimeout(() => {
+          document.body.style.opacity = "1";
+        }, 1500);
+
         initializeScrollytelling();
         initializeProgressIndicators();
         initScrollEffects();
@@ -1564,13 +1569,16 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
 
       // Reservierungs-Modal öffnen
       function openReservationModal() {
-        reservationModal.style.display = 'block';
-        displayErrors([]);
-        
-        // Setze min-Datum auf heute (verhindert Vergangenheit)
-        const dateInput = document.getElementById('date');
-        const today = new Date().toISOString().split('T')[0];
-        dateInput.min = today;
+        // ===== RESERVATIONSFORMULAR-DELAY 2s =====
+        setTimeout(() => {
+          reservationModal.style.display = 'block';
+          displayErrors([]);
+          
+          // Setze min-Datum auf heute (verhindert Vergangenheit)
+          const dateInput = document.getElementById('date');
+          const today = new Date().toISOString().split('T')[0];
+          dateInput.min = today;
+        }, 2000);
       }
 
       // Reservierungs-Modal schließen
