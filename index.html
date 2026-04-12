@@ -15,7 +15,7 @@
 
   <body>
     <!-- Navbar -->
-    <nav class="navbar">
+    <aside class="navbar">
       <ul class="nav-center">
         <li>
           <a href="#home"
@@ -35,7 +35,7 @@
         <span></span>
         <span></span>
       </button>
-    </nav>
+    </aside>
 
     <!-- Mobile Menu -->
     <div id="mobileMenu" class="mobile-menu">
@@ -499,18 +499,6 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
           </ul>
         </div>
 
-        <!-- Mittlere Spalte: Kontaktformular -->
-        <div class="footer-column footer-contact">
-          <h4>Kontaktieren Sie uns</h4>
-          <div id="contactFormErrors" class="contact-errors" style="display: none; background-color: #f8d7da; color: #721c24; padding: 8px; border-radius: 4px; margin-bottom: 10px; border: 1px solid #f5c6cb; font-size: 12px;"></div>
-          <form id="contactFormWrapper" class="contact-form" action="https://formspree.io/f/mnjozpep" method="POST">
-            <input type="text" id="name" name="name" placeholder="Ihr Name" required />
-            <input type="email" id="email" name="email" placeholder="Ihre E-Mail" required />
-            <textarea id="message" name="message" placeholder="Ihre Nachricht" rows="3" required></textarea>
-            <button type="submit" class="contact-submit-btn">Nachricht absenden</button>
-          </form>
-        </div>
-
         <!-- Rechte Spalte (1/3): Social Icons -->
         <div class="footer-column footer-right">
           <div class="footer-social">
@@ -524,6 +512,18 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
               </a>
             </div>
           </div>
+        </div>
+
+        <!-- Mittlere Spalte: Kontaktformular -->
+        <div class="footer-column footer-contact">
+          <h4>Kontaktieren Sie uns</h4>
+          <div id="contactFormErrors" class="contact-errors" style="display: none; background-color: #f8d7da; color: #721c24; padding: 8px; border-radius: 4px; margin-bottom: 10px; border: 1px solid #f5c6cb; font-size: 12px;"></div>
+          <form id="contactFormWrapper" class="contact-form" action="https://formspree.io/f/mnjozpep" method="POST">
+            <input type="text" id="name" name="name" placeholder="Ihr Name" required />
+            <input type="email" id="email" name="email" placeholder="Ihre E-Mail" required />
+            <textarea id="message" name="message" placeholder="Ihre Nachricht" rows="3" required></textarea>
+            <button type="submit" class="contact-submit-btn">Nachricht absenden</button>
+          </form>
         </div>
       </div>
 
