@@ -13,9 +13,9 @@
       rel="stylesheet" />
   </head>
 
-  <body style="opacity: 0; transition: opacity 0.3s ease;">
+  <body>
     <!-- Navbar -->
-    <aside class="navbar">
+    <nav class="navbar">
       <ul class="nav-center">
         <li>
           <a id="nav-home-link" href="#home"
@@ -28,14 +28,14 @@
         <li><a id="nav-angebote-link" href="#angebote">Angebote</a></li>
       </ul>
       <!-- Reservieren Button -->
-      <a id="nav-reserve-btn" href="#reservation" class="reservation-btn-primary">Reservieren</a>
+      <a id="nav-reserve-btn" href="#reservation" class="reserve-btn">Reservieren</a>
       <!-- Hamburger Menu Button -->
       <button id="hamburgerBtn" class="hamburger-btn" aria-label="Menu">
         <span></span>
         <span></span>
         <span></span>
       </button>
-    </aside>
+    </nav>
 
     <!-- Mobile Menu -->
     <div id="mobileMenu" class="mobile-menu">
@@ -59,7 +59,7 @@
           </a>
         </div>
         <p class="hero-subtitle">Entdecken Sie 280 Jahre Geschichte</p>
-        <a href="#timeline" class="hero-cta">Die Geschichte erkunden</a>
+        <a id="hero-cta-btn" href="#timeline" class="hero-cta">Die Geschichte erkunden</a>
         <div class="scroll-indicator">
           <span></span>
           <span></span>
@@ -105,31 +105,31 @@
       <div class="scroll-trigger-container">
         <!-- Progress Indicators -->
         <div class="progress-indicators">
-          <div class="progress-dot active" data-step="step-0" title="1745 – Ein Duft liegt in der Luft">
+          <div id="progress-dot-0" class="progress-dot active" data-step="0" title="1745 – Ein Duft liegt in der Luft">
             <span class="dot-label">1745</span>
           </div>
-          <div class="progress-dot" data-step="step-1" title="1791–1850 – Die Idee wächst weiter">
+          <div id="progress-dot-1" class="progress-dot" data-step="1" title="1791–1850 – Die Idee wächst weiter">
             <span class="dot-label">1850</span>
           </div>
-          <div class="progress-dot" data-step="step-2" title="1890–1905 – Der Moment des Aufbruchs">
+          <div id="progress-dot-2" class="progress-dot" data-step="2" title="1890–1905 – Der Moment des Aufbruchs">
             <span class="dot-label">1890</span>
           </div>
-          <div class="progress-dot" data-step="step-3" title="1908/09 – Ein Haus wird zum Symbol">
+          <div id="progress-dot-3" class="progress-dot" data-step="3" title="1908/09 – Ein Haus wird zum Symbol">
             <span class="dot-label">1909</span>
           </div>
-          <div class="progress-dot" data-step="step-4" title="1946/47 – Ein Bruch in der Geschichte">
+          <div id="progress-dot-4" class="progress-dot" data-step="4" title="1946/47 – Ein Bruch in der Geschichte">
             <span class="dot-label">1947</span>
           </div>
-          <div class="progress-dot" data-step="step-5" title="1994–1996 – Die Rückkehr des Lichts">
+          <div id="progress-dot-5" class="progress-dot" data-step="5" title="1994–1996 – Die Rückkehr des Lichts">
             <span class="dot-label">1996</span>
           </div>
-          <div class="progress-dot" data-step="step-6" title="Heute – Ein Ort zum Verweilen">
+          <div id="progress-dot-6" class="progress-dot" data-step="6" title="Heute – Ein Ort zum Verweilen">
             <span class="dot-label">Heute</span>
           </div>
         </div>
 
         <!-- Period 1: 1745 -->
-        <div class="trigger-box" data-step="step-0" data-layout="left" data-title="1745 – Ein Duft liegt in der Luft" data-text="Jean George Riquet öffnet in Leipzig die Türen zu einer neuen Welt: Tee, Kaffee, Gewürze aus der Ferne. Bald wird sein Laden zur ersten Adresse für feine Genüsse – selbst Goethe soll hier seiner Schokoladenlust nachgegeben haben." data-img="assets/1745.jpg" data-audio="audio/424790__bolkmar__crowded-street-at-medieval-market.wav">
+        <div id="trigger-box-0" class="trigger-box" data-step="0" data-layout="left" data-title="1745 – Ein Duft liegt in der Luft" data-text="Jean George Riquet öffnet in Leipzig die Türen zu einer neuen Welt: Tee, Kaffee, Gewürze aus der Ferne. Bald wird sein Laden zur ersten Adresse für feine Genüsse – selbst Goethe soll hier seiner Schokoladenlust nachgegeben haben." data-img="assets/1745.jpg" data-audio="audio/424790__bolkmar__crowded-street-at-medieval-market.wav">
           <div class="trigger-image">
             <img src="assets/timeline/riquet_goete_schoko.png" alt="Periode 1745" />
           </div>
@@ -141,7 +141,7 @@
         </div>
 
         <!-- Period 2: 1791–1850 -->
-        <div class="trigger-box" data-step="step-1" data-layout="right" data-title="1791–1850 – Die Idee wächst weiter" data-text="Nach Riquets Tod lebt sein Traum weiter. Neffe und Nachfolger erweitern das Sortiment, Christian Friedrich Meyer führt es in neue Zeiten. Tee trifft Kakao, Marmelade auf edle Tropfen und fernöstliche Waren. Leipzig entdeckt seinen ersten echten Feinkosttempel." data-img="assets/1850.jpg" data-audio="audio/industrial-era-ambience.wav">
+        <div id="trigger-box-1" class="trigger-box" data-step="1" data-layout="right" data-title="1791–1850 – Die Idee wächst weiter" data-text="Nach Riquets Tod lebt sein Traum weiter. Neffe und Nachfolger erweitern das Sortiment, Christian Friedrich Meyer führt es in neue Zeiten. Tee trifft Kakao, Marmelade auf edle Tropfen und fernöstliche Waren. Leipzig entdeckt seinen ersten echten Feinkosttempel." data-img="assets/1850.jpg" data-audio="audio/industrial-era-ambience.wav">
           <div class="trigger-content">
             <div class="trigger-date">1850</div>
             <h3>Die Idee wächst weiter</h3>
@@ -153,7 +153,7 @@
         </div>
 
         <!-- Period 3: 1890–1905 -->
-        <div class="trigger-box" data-step="step-2" data-layout="left" data-title="1890–1905 – Der Moment des Aufbruchs" data-text="Jetzt wird nicht nur gehandelt, sondern geschaffen. Riquet beginnt, eigenen Kakao zu produzieren – erst in der Stadt, dann vor den Toren Leipzigs. Die Firma wächst rasant, Maschinen laufen, Menschen arbeiten, Visionen nehmen Form an." data-img="assets/1890.jpg" data-audio="audio/modern-cafe-atmosphere.wav">
+        <div id="trigger-box-2" class="trigger-box" data-step="2" data-layout="left" data-title="1890–1905 – Der Moment des Aufbruchs" data-text="Jetzt wird nicht nur gehandelt, sondern geschaffen. Riquet beginnt, eigenen Kakao zu produzieren – erst in der Stadt, dann vor den Toren Leipzigs. Die Firma wächst rasant, Maschinen laufen, Menschen arbeiten, Visionen nehmen Form an." data-img="assets/1890.jpg" data-audio="audio/modern-cafe-atmosphere.wav">
           <div class="trigger-image">
             <img src="assets/timeline/fabrike_1890_1.png" alt="1890" />
           </div>
@@ -165,7 +165,7 @@
         </div>
 
         <!-- Period 4: 1908/09 -->
-        <div class="trigger-box" data-step="step-3" data-layout="right" data-title="1908/09 – Ein Haus wird zum Symbol" data-text="Mit dem Riquet-Haus bekommt die Geschichte ein Gesicht: Jugendstil, Pagodendach, schimmernde Mosaike. Und über allem wachen die Elefanten am Eingang – stark, stolz, unvergesslich. Leipzig hat ein neues Wahrzeichen." data-img="assets/Riquethaus1909.jpg" data-audio="audio/modern-cafe-atmosphere.wav">
+        <div id="trigger-box-3" class="trigger-box" data-step="3" data-layout="right" data-title="1908/09 – Ein Haus wird zum Symbol" data-text="Mit dem Riquet-Haus bekommt die Geschichte ein Gesicht: Jugendstil, Pagodendach, schimmernde Mosaike. Und über allem wachen die Elefanten am Eingang – stark, stolz, unvergesslich. Leipzig hat ein neues Wahrzeichen." data-img="assets/Riquethaus1909.jpg" data-audio="audio/modern-cafe-atmosphere.wav">
           <div class="trigger-content">
             <div class="trigger-date">1909</div>
             <h3>Ein Haus wird zum Symbol</h3>
@@ -177,7 +177,7 @@
         </div>
 
         <!-- Period 5: 1946/47 -->
-        <div class="trigger-box" data-step="step-4" data-layout="left" data-title="1946/47 – Ein Bruch in der Geschichte" data-text="Der Krieg hinterlässt Spuren. Riquet wird enteignet, Schokolade weicht Bonbons, Namen ändern sich. Doch die Elefanten bleiben – stumme Zeugen einer bewegten Zeit." data-img="assets/1947.jpg" data-audio="audio/modern-cafe-atmosphere.wav">
+        <div id="trigger-box-4" class="trigger-box" data-step="4" data-layout="left" data-title="1946/47 – Ein Bruch in der Geschichte" data-text="Der Krieg hinterlässt Spuren. Riquet wird enteignet, Schokolade weicht Bonbons, Namen ändern sich. Doch die Elefanten bleiben – stumme Zeugen einer bewegten Zeit." data-img="assets/1947.jpg" data-audio="audio/modern-cafe-atmosphere.wav">
           <div class="trigger-image">
             <img src="assets/timeline/konsu.png" alt="1947" />
           </div>
@@ -189,7 +189,7 @@
         </div>
 
         <!-- Period 6: 1994–1996 -->
-        <div class="trigger-box" data-step="step-5" data-layout="right" data-title="1994–1996 – Die Rückkehr des Lichts" data-text="Nach Jahren des Wartens wird das Haus behutsam restauriert. Der Turm erhebt sich wieder, Geschichte wird bewahrt. 1996 öffnet das Kaffeehaus Riquet – und mit ihm kehren Genuss und Leben zurück." data-img="assets/1996.jpg" data-audio="audio/modern-cafe-atmosphere.wav">
+        <div id="trigger-box-5" class="trigger-box" data-step="5" data-layout="right" data-title="1994–1996 – Die Rückkehr des Lichts" data-text="Nach Jahren des Wartens wird das Haus behutsam restauriert. Der Turm erhebt sich wieder, Geschichte wird bewahrt. 1996 öffnet das Kaffeehaus Riquet – und mit ihm kehren Genuss und Leben zurück." data-img="assets/1996.jpg" data-audio="audio/modern-cafe-atmosphere.wav">
           <div class="trigger-content">
             <div class="trigger-date">1996</div>
             <h3>Die Rückkehr des Lichts</h3>
@@ -201,7 +201,7 @@
         </div>
 
            <!-- Period 7: Heute -->
-        <div class="trigger-box" data-step="step-6" data-layout="left" data-title="Heute – Ein Ort zum Verweilen" data-text="Zwischen Jugendstil und Kaffeeduft treffen sich Vergangenheit und Gegenwart. Das Riquet-Haus ist kein Museum – sondern ein lebendiger Ort. Zum Genießen, Staunen und Ankommen." data-img="assets/heute.webp" data-audio="audio/modern-cafe-atmosphere.wav">
+        <div id="trigger-box-6" class="trigger-box" data-step="6" data-layout="left" data-title="Heute – Ein Ort zum Verweilen" data-text="Zwischen Jugendstil und Kaffeeduft treffen sich Vergangenheit und Gegenwart. Das Riquet-Haus ist kein Museum – sondern ein lebendiger Ort. Zum Genießen, Staunen und Ankommen." data-img="assets/heute.webp" data-audio="audio/modern-cafe-atmosphere.wav">
           <div class="trigger-image" style="position: relative; display: flex; justify-content: center; align-items: center; height: auto; min-height: 450px; margin: 0 auto; gap: 20px; padding: 0 60px;">
             <!-- Left Arrow -->
             <button class="timeline-carousel-arrow timeline-carousel-prev" style="position: absolute; left: 20px; top: 50%; transform: translateY(-50%); background: rgba(182, 69, 44, 0.8); border: none; color: white; font-size: 16px; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; z-index: 20; display: flex; align-items: center; justify-content: center; text-align: center; line-height: 1;">◄</button>
@@ -284,8 +284,7 @@
           <div class="media-item media-episodes-list">
             <h3>Episoden</h3>
             <!-- Podcast Episodes List -->
-            <div class="podcast-player">
-                <div class="podcast-episode">
+                <div id="podcast-episode-1" class="podcast-episode">
                   <div class="episode-header">
                     <h4>Episode 1: Der Anfang eines Traums</h4>
                     <p class="episode-description">Mit nur 16 Jahren kommt Jean George Riquet 1745 nach Leipzig. Als Glaubensflüchtling beginnt er hier ein neues Leben – mit Mut, Unternehmergeist und dem Handel exotischer Waren wie Kaffee und Kakao. Diese Episode erzählt von einem Neuanfang, der Geschichte schreibt.
@@ -300,9 +299,7 @@
                     <span class="player-time">0:00</span>
                   </div>
                 </div>
-                <div class="podcast-episode">
-                  <div class="episode-header">
-                    <h4>Episode 2: Vertrauen als Geschäftsmodell</h4>
+                <div id="podcast-episode-2" class="podcast-episode">
                     <p class="episode-description">Über Generationen hinweg wächst das Handelshaus Riquet durch Verlässlichkeit, familiären Zusammenhalt und starke Netzwerke. Vertrauen wird zum zentralen Erfolgsfaktor – und sichert Kontinuität in bewegten Zeiten.</p>
                   </div>
                   <div class="custom-player">
@@ -314,7 +311,7 @@
                     <span class="player-time">0:00</span>
                   </div>
                 </div>
-                <div class="podcast-episode podcast-episode-coming-soon">
+                <div id="podcast-episode-3" class="podcast-episode podcast-episode-coming-soon">
                   <div class="episode-header">
                     <h4>Episode 3: Die Fabrik und die Maschinen</h4>
                     <p class="episode-description"></p>
@@ -347,10 +344,10 @@
 Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riquethaus: besondere Momente, neue Kreationen, historische Details und das lebendige Treiben im Café.</p>
           <p>Verpassen Sie keine neuen Kapitel – folgen Sie uns auf Instagram und Facebook.</p>
           <div class="social-links">
-            <a href="https://www.instagram.com/riquethaus/" target="_blank" class="social-icon" title="Instagram">
+            <a id="social-header-instagram-link" href="https://www.instagram.com/riquethaus/" target="_blank" class="social-icon" title="Instagram">
               <i class="fab fa-instagram"></i>
             </a>
-            <a href="https://www.facebook.com/pages/Riquet-Kaffehaus/164233723594776" target="_blank" class="social-icon" title="Facebook">
+            <a id="social-header-facebook-link" href="https://www.facebook.com/pages/Riquet-Kaffehaus/164233723594776" target="_blank" class="social-icon" title="Facebook">
               <i class="fab fa-facebook-f"></i>
             </a>
           </div>
@@ -465,7 +462,7 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
             <li>E-Mail: info@riquethaus.de</li>
           </ul>
 
-          <a href="#reservation" class="about-location-btn">Tisch Reservieren</a>
+          <a id="about-location-btn" href="#reservation" class="about-location-btn">Tisch Reservieren</a>
         </div>
 
         <!-- Rechte Seite: Galerie Bilder -->
@@ -490,13 +487,25 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
         <!-- Linke Spalte (2/3): Links -->
         <div class="footer-column footer-left">
           <ul>
-            <li><a href="#timeline">Timeline</a></li>
-            <li><a href="#podcast">Podcast</a></li>
-            <li><a href="#social">Social</a></li>
-            <li><a href="#specialGalleryScroll">Angebot</a></li>
-            <li><a href="https://riquethaus.de/kontakt/" target="_blank">Impressum</a></li>
-            <li><a href="https://riquethaus.de/datenschutz/" target="_blank">Datenschutz</a></li>
+            <li><a id="footer-timeline-link" href="#timeline">Timeline</a></li>
+            <li><a id="footer-podcast-link" href="#podcast">Podcast</a></li>
+            <li><a id="footer-social-link" href="#social">Social</a></li>
+            <li><a id="footer-angebot-link" href="#specialGalleryScroll">Angebot</a></li>
+            <li><a id="footer-impressum-link" href="https://riquethaus.de/kontakt/" target="_blank">Impressum</a></li>
+            <li><a id="footer-datenschutz-link" href="https://riquethaus.de/datenschutz/" target="_blank">Datenschutz</a></li>
           </ul>
+        </div>
+
+        <!-- Mittlere Spalte: Kontaktformular -->
+        <div class="footer-column footer-contact">
+          <h4>Kontaktieren Sie uns</h4>
+          <div id="contactFormErrors" class="contact-errors" style="display: none; background-color: #f8d7da; color: #721c24; padding: 8px; border-radius: 4px; margin-bottom: 10px; border: 1px solid #f5c6cb; font-size: 12px;"></div>
+          <form id="contactForm" class="contact-form" action="https://formspree.io/f/mnjozpep" method="POST">
+            <input type="text" id="contact-name" name="name" placeholder="Ihr Name" required />
+            <input type="email" id="contact-email" name="email" placeholder="Ihre E-Mail" required />
+            <textarea id="contact-message" name="message" placeholder="Ihre Nachricht" rows="3" required></textarea>
+            <button type="submit" id="contact-submit-btn" class="contact-submit-btn">Nachricht absenden</button>
+          </form>
         </div>
 
         <!-- Rechte Spalte (1/3): Social Icons -->
@@ -504,26 +513,14 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
           <div class="footer-social">
             <h4>Folgen Sie uns</h4>
             <div class="social-links">
-              <a href="https://www.instagram.com/riquethaus/" target="_blank" class="social-icon" title="Instagram">
+              <a id="footer-instagram-link" href="https://www.instagram.com/riquethaus/" target="_blank" class="social-icon" title="Instagram">
                 <i class="fab fa-instagram"></i>
               </a>
-              <a href="https://www.facebook.com/pages/Riquet-Kaffeehaus/164233723594776" target="_blank" class="social-icon" title="Facebook">
+              <a id="footer-facebook-link" href="https://www.facebook.com/pages/Riquet-Kaffeehaus/164233723594776" target="_blank" class="social-icon" title="Facebook">
                 <i class="fab fa-facebook-f"></i>
               </a>
             </div>
           </div>
-        </div>
-
-        <!-- Mittlere Spalte: Kontaktformular -->
-        <div class="footer-column footer-contact">
-          <h4>Kontaktieren Sie uns</h4>
-          <div id="contactFormErrors" class="contact-errors" style="display: none; background-color: #f8d7da; color: #721c24; padding: 8px; border-radius: 4px; margin-bottom: 10px; border: 1px solid #f5c6cb; font-size: 12px;"></div>
-          <form id="contactFormWrapper" class="contact-form" action="https://formspree.io/f/mnjozpep" method="POST">
-            <input type="text" id="name" name="name" placeholder="Ihr Name" required />
-            <input type="email" id="email" name="email" placeholder="Ihre E-Mail" required />
-            <textarea id="message" name="message" placeholder="Ihre Nachricht" rows="3" required></textarea>
-            <button type="submit" class="contact-submit-btn">Nachricht absenden</button>
-          </form>
         </div>
       </div>
 
@@ -549,30 +546,30 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
           <span class="reservation-close-btn">&times;</span>
           <h2>Tischreservierung</h2>
           <div id="reservationFormErrors" class="reservation-errors" style="display: none; background-color: #f8d7da; color: #721c24; padding: 12px; border-radius: 4px; margin-bottom: 15px; border: 1px solid #f5c6cb; min-height: 20px; font-size: 13px;"></div>
-          <form id="reservationFormWrapper" class="reservation-form" action="https://formspree.io/f/mnjozpep" method="POST">
+          <form id="reservationForm" class="reservation-form" action="https://formspree.io/f/mnjozpep" method="POST">
             <div class="form-group">
-              <label for="surname">Nachname</label>
+              <label for="reservation-surname">Nachname</label>
               <input type="text" id="reservation-surname" name="surname" placeholder="Ihr Nachname" required />
             </div>
             
             <div class="form-group">
-              <label for="date">Datum</label>
-              <input type="date" id="date" name="date" required />
+              <label for="reservation-date">Datum</label>
+              <input type="date" id="reservation-date" name="date" required />
             </div>
             
             <div class="form-group">
-              <label for="guests">Personenzahl</label>
-              <input type="number" id="guests" name="guests" min="2" max="20" placeholder="2-20 Personen" required />
+              <label for="reservation-guests">Personenzahl</label>
+              <input type="number" id="reservation-guests" name="guests" min="2" max="20" placeholder="2-20 Personen" required />
             </div>
             
             <div class="form-group-row">
               <div class="form-group">
-                <label for="timeFrom">Von (Uhrzeit)</label>
-                <input type="time" id="timeFrom" name="timeFrom" required />
+                <label for="reservation-time-from">Von (Uhrzeit)</label>
+                <input type="time" id="reservation-time-from" name="timeFrom" required />
               </div>
               <div class="form-group">
-                <label for="timeTo">Bis (Uhrzeit)</label>
-                <input type="time" id="timeTo" name="timeTo" required />
+                <label for="reservation-time-to">Bis (Uhrzeit)</label>
+                <input type="time" id="reservation-time-to" name="timeTo" required />
               </div>
             </div>
 
@@ -581,7 +578,7 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
               <input type="email" id="reservation-email" name="email" placeholder="Ihre E-Mail" required />
             </div>
 
-            <button type="submit" class="reservation-submit-btn">Anfragen</button>
+            <button type="submit" id="reservation-submit-btn" class="reservation-submit-btn">Anfragen</button>
           </form>
         </div>
       </div>
@@ -1012,7 +1009,7 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
         setupTimelineVideoEventListeners();
 
         // Carousel für Timeline Videos
-        const timelineVideoItems = document.querySelectorAll('.trigger-box[data-step="step-6"] .timeline-video-item');
+        const timelineVideoItems = document.querySelectorAll('.trigger-box[data-step="6"] .timeline-video-item');
         const prevBtn = document.querySelector('.timeline-carousel-prev');
         const nextBtn = document.querySelector('.timeline-carousel-next');
         let currentVideoIndex = 0;
@@ -1071,7 +1068,7 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
 
           // Keyboard Navigation (Arrow keys)
           document.addEventListener('keydown', (e) => {
-            const trigger = document.querySelector('.trigger-box[data-step="step-6"]');
+            const trigger = document.querySelector('.trigger-box[data-step="6"]');
             if (!trigger) return;
             
             const rect = trigger.getBoundingClientRect();
@@ -1296,11 +1293,6 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
 
       // ===== INITIALIZATION ON DOM READY =====
       document.addEventListener("DOMContentLoaded", () => {
-        // ===== CONTENT DELAY +1.5s =====
-        setTimeout(() => {
-          document.body.style.opacity = "1";
-        }, 1500);
-
         initializeScrollytelling();
         initializeProgressIndicators();
         initScrollEffects();
@@ -1489,7 +1481,7 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
       }
       
       // Echtzeit-Validierung für Kontaktformular: Validiere nur wenn Nutzer ein Feld verlässt
-      const contactInputs = document.querySelectorAll('#contactFormWrapper input, #contactFormWrapper textarea');
+      const contactInputs = document.querySelectorAll('#contactForm input, #contactForm textarea');
       contactInputs.forEach(input => {
         input.addEventListener('blur', function() {
           const validation = validateContactForm();
@@ -1498,7 +1490,7 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
       });
       
       // Kontaktformular Event Listener
-      const contactFormWrapper = document.getElementById('contactFormWrapper');
+      const contactFormWrapper = document.getElementById('contactForm');
       const contactSuccessConfirmation = document.getElementById('contactSuccessConfirmation');
       const contactCloseBtn = document.querySelector('.close-btn');
       const closeModalBtn = document.getElementById('closeModalBtn');
@@ -1562,23 +1554,20 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
       // ===== RESERVATION FORM SCRIPT =====
       const reservationModal = document.getElementById('reservationModal');
       const reservationSuccessConfirmation = document.getElementById('reservationSuccessConfirmation');
-      const reservationFormWrapper = document.getElementById('reservationFormWrapper');
+      const reservationFormWrapper = document.getElementById('reservationForm');
       const reservationCloseBtn = document.querySelector('.reservation-close-btn');
       const reservationConfirmCloseBtn = document.querySelector('.reservation-confirm-close-btn');
       const closeReservationConfirmBtn = document.getElementById('closeReservationConfirmBtn');
 
       // Reservierungs-Modal öffnen
       function openReservationModal() {
-        // ===== RESERVATIONSFORMULAR-DELAY 2s =====
-        setTimeout(() => {
-          reservationModal.style.display = 'block';
-          displayErrors([]);
-          
-          // Setze min-Datum auf heute (verhindert Vergangenheit)
-          const dateInput = document.getElementById('date');
-          const today = new Date().toISOString().split('T')[0];
-          dateInput.min = today;
-        }, 2000);
+        reservationModal.style.display = 'block';
+        displayErrors([]);
+        
+        // Setze min-Datum auf heute (verhindert Vergangenheit)
+        const dateInput = document.getElementById('date');
+        const today = new Date().toISOString().split('T')[0];
+        dateInput.min = today;
       }
 
       // Reservierungs-Modal schließen
@@ -1629,7 +1618,7 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
 
       // Validierungsfunktion für Reservierungsformular
       function validateReservationForm() {
-        const surname = document.getElementById('reservation-surname').value.trim();
+        const surname = document.getElementById('surname').value.trim();
         const date = document.getElementById('date').value;
         const guests = document.getElementById('guests').value;
         const timeFrom = document.getElementById('timeFrom').value;
@@ -1767,7 +1756,7 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
         displayErrors([]);
         
         // Form Daten sammeln
-        const formData = new FormData(reservationFormWrapper);
+        const formData = new FormData(reservationForm);
         
         // AJAX Request zu Formspree (verhindert Umleitung)
         fetch('https://formspree.io/f/mnjozpep', {
@@ -1782,7 +1771,7 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
             // Schließe das Formular-Modal und zeige Bestätigungs-Modal
             closeReservationModal();
             reservationSuccessConfirmation.style.display = 'block';
-            reservationFormWrapper.reset();
+            reservationForm.reset();
           } else {
             alert('Es gab einen Fehler. Bitte versuchen Sie es später erneut.');
           }
@@ -1805,7 +1794,7 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
       });
       
       // Echtzeit-Validierung: Validiere nur wenn Nutzer ein Feld verlässt (blur)
-      const formInputs = document.querySelectorAll('#reservationFormWrapper input');
+      const formInputs = document.querySelectorAll('#reservationForm input');
       formInputs.forEach(input => {
         input.addEventListener('blur', function() {
           const validation = validateReservationForm();
