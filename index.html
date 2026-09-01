@@ -792,13 +792,18 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
       const carouselNext = document.getElementById("carouselNext");
 
       function showSlide(n) {
+        if (!slides.length) return;
+
         currentSlide = (n + slides.length) % slides.length;
 
         slides.forEach((slide) => slide.classList.remove("active"));
-        dots.forEach((dot) => dot.classList.remove("active"));
+
+        if (dots.length) {
+          dots.forEach((dot) => dot.classList.remove("active"));
+          dots[currentSlide]?.classList.add("active");
+        }
 
         slides[currentSlide].classList.add("active");
-        dots[currentSlide].classList.add("active");
       }
 
       function nextSlide() {
@@ -819,9 +824,11 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
       });
 
       // Auto-Carousel alle 5 Sekunden
-      setInterval(() => {
-        nextSlide();
-      }, 5000);
+      if (slides.length > 1) {
+        setInterval(() => {
+          nextSlide();
+        }, 5000);
+      }
 
       // ===== VIDEO LIGHTBOX =====
       function openVideoLightbox(videoSrc) {
@@ -1428,22 +1435,19 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
 
     <!-- Contact Form Script -->
     <script>
-      // Validierungsfunktion für Kontaktformular
       function validateContactForm() {
-        const name = document.getElementById('name').value.trim();
-        const email = document.getElementById('email').value.trim();
-        const message = document.getElementById('message').value.trim();
-        
+        const name = document.getElementById('contact-name')?.value.trim() ?? '';
+        const email = document.getElementById('contact-email')?.value.trim() ?? '';
+        const message = document.getElementById('contact-message')?.value.trim() ?? '';
+
         const errors = [];
-        
-        // Name validieren
+
         if (!name) {
           errors.push('Bitte geben Sie Ihren Namen ein.');
         } else if (name.length < 2) {
           errors.push('Name muss mindestens 2 Zeichen lang sein.');
         }
-        
-        // Email validieren
+
         if (!email) {
           errors.push('Bitte geben Sie Ihre E-Mail ein.');
         } else {
@@ -1452,106 +1456,103 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
             errors.push('Bitte geben Sie eine gültige E-Mail ein.');
           }
         }
-        
-        // Nachricht validieren
+
         if (!message) {
           errors.push('Bitte geben Sie eine Nachricht ein.');
         } else if (message.length < 10) {
           errors.push('Nachricht muss mindestens 10 Zeichen lang sein.');
         }
-        
+
         return { valid: errors.length === 0, errors };
       }
-      
-      // Fehlermeldungen für Kontaktformular anzeigen
+
       function displayContactErrors(errors) {
         const errorContainer = document.getElementById('contactFormErrors');
+        if (!errorContainer) return;
+
         if (errors.length === 0) {
           errorContainer.style.display = 'none';
           errorContainer.innerHTML = '';
           return;
         }
-        
-        const errorHTML = '<strong>⚠️ Fehler:</strong><ul style="margin: 4px 0 0 20px; padding: 0;">' + 
-          errors.map(error => '<li style="margin: 2px 0;">' + error + '</li>').join('') + 
+
+        const errorHTML = '<strong>⚠️ Fehler:</strong><ul style="margin: 4px 0 0 20px; padding: 0;">' +
+          errors.map(error => '<li style="margin: 2px 0;">' + error + '</li>').join('') +
           '</ul>';
-        
+
         errorContainer.innerHTML = errorHTML;
         errorContainer.style.display = 'block';
       }
-      
-      // Echtzeit-Validierung für Kontaktformular: Validiere nur wenn Nutzer ein Feld verlässt
-      const contactInputs = document.querySelectorAll('#contactForm input, #contactForm textarea');
-      contactInputs.forEach(input => {
-        input.addEventListener('blur', function() {
-          const validation = validateContactForm();
-          displayContactErrors(validation.errors);
-        });
-      });
-      
-      // Kontaktformular Event Listener
+
       const contactFormWrapper = document.getElementById('contactForm');
       const contactSuccessConfirmation = document.getElementById('contactSuccessConfirmation');
       const contactCloseBtn = document.querySelector('.close-btn');
       const closeModalBtn = document.getElementById('closeModalBtn');
 
-      contactFormWrapper.addEventListener('submit', function(e) {
-        e.preventDefault();
-        
-        // Validierung durchführen
-        const validation = validateContactForm();
-        if (!validation.valid) {
-          displayContactErrors(validation.errors);
-          return;
-        }
-        
-        // Fehler verstecken wenn Validierung erfolgreich
-        displayContactErrors([]);
-        
-        // Form Daten sammeln
-        const formData = new FormData(contactFormWrapper);
-        
-        // AJAX Request zu Formspree (verhindert Umleitung)
-        fetch('https://formspree.io/f/mnjozpep', {
-          method: 'POST',
-          body: formData,
-          headers: {
-            'Accept': 'application/json'
-          }
-        })
-        .then(response => {
-          if (response.ok) {
-            // Zeige Modal statt Umleitung
-            contactSuccessConfirmation.style.display = 'block';
-            contactFormWrapper.reset();
-          } else {
-            alert('Es gab einen Fehler. Bitte versuchen Sie es später erneut.');
-          }
-        })
-        .catch(error => {
-          console.error('Fehler:', error);
-          alert('Verbindungsfehler. Bitte überprüfen Sie Ihre Internetverbindung.');
+      if (contactFormWrapper) {
+        const contactInputs = contactFormWrapper.querySelectorAll('input, textarea');
+        contactInputs.forEach(input => {
+          input.addEventListener('blur', function() {
+            const validation = validateContactForm();
+            displayContactErrors(validation.errors);
+          });
         });
-      });
 
-      // Modal schließen beim X-Button
-      contactCloseBtn.addEventListener('click', function() {
-        contactSuccessConfirmation.style.display = 'none';
-      });
+        contactFormWrapper.addEventListener('submit', function(e) {
+          e.preventDefault();
 
-      // Modal schließen beim OK-Button
-      closeModalBtn.addEventListener('click', function() {
-        contactSuccessConfirmation.style.display = 'none';
-      });
+          const validation = validateContactForm();
+          if (!validation.valid) {
+            displayContactErrors(validation.errors);
+            return;
+          }
 
-      // Modal schließen bei Klick außerhalb des Inhalts
+          displayContactErrors([]);
+
+          const formData = new FormData(contactFormWrapper);
+
+          fetch('https://formspree.io/f/mnjozpep', {
+            method: 'POST',
+            body: formData,
+            headers: {
+              'Accept': 'application/json'
+            }
+          })
+          .then(response => {
+            if (response.ok) {
+              if (contactSuccessConfirmation) {
+                contactSuccessConfirmation.style.display = 'block';
+              }
+              contactFormWrapper.reset();
+            } else {
+              alert('Es gab einen Fehler. Bitte versuchen Sie es später erneut.');
+            }
+          })
+          .catch(error => {
+            console.error('Fehler:', error);
+            alert('Verbindungsfehler. Bitte überprüfen Sie Ihre Internetverbindung.');
+          });
+        });
+      }
+
+      if (contactCloseBtn && contactSuccessConfirmation) {
+        contactCloseBtn.addEventListener('click', function() {
+          contactSuccessConfirmation.style.display = 'none';
+        });
+      }
+
+      if (closeModalBtn && contactSuccessConfirmation) {
+        closeModalBtn.addEventListener('click', function() {
+          contactSuccessConfirmation.style.display = 'none';
+        });
+      }
+
       window.addEventListener('click', function(e) {
-        if (e.target === contactSuccessConfirmation) {
+        if (contactSuccessConfirmation && e.target === contactSuccessConfirmation) {
           contactSuccessConfirmation.style.display = 'none';
         }
       });
 
-      // ===== RESERVATION FORM SCRIPT =====
       const reservationModal = document.getElementById('reservationModal');
       const reservationSuccessConfirmation = document.getElementById('reservationSuccessConfirmation');
       const reservationFormWrapper = document.getElementById('reservationForm');
@@ -1559,28 +1560,31 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
       const reservationConfirmCloseBtn = document.querySelector('.reservation-confirm-close-btn');
       const closeReservationConfirmBtn = document.getElementById('closeReservationConfirmBtn');
 
-      // Reservierungs-Modal öffnen
       function openReservationModal() {
-        reservationModal.style.display = 'block';
+        if (reservationModal) {
+          reservationModal.style.display = 'block';
+        }
         displayErrors([]);
-        
-        // Setze min-Datum auf heute (verhindert Vergangenheit)
-        const dateInput = document.getElementById('date');
-        const today = new Date().toISOString().split('T')[0];
-        dateInput.min = today;
+
+        const dateInput = document.getElementById('reservation-date');
+        if (dateInput) {
+          const today = new Date().toISOString().split('T')[0];
+          dateInput.min = today;
+        }
       }
 
-      // Reservierungs-Modal schließen
       function closeReservationModal() {
-        reservationModal.style.display = 'none';
+        if (reservationModal) {
+          reservationModal.style.display = 'none';
+        }
       }
 
-      // Reservierungs-Bestätigungs-Modal schließen
       function closeReservationConfirmModal() {
-        reservationSuccessConfirmation.style.display = 'none';
+        if (reservationSuccessConfirmation) {
+          reservationSuccessConfirmation.style.display = 'none';
+        }
       }
 
-      // Buttons für Modal öffnen - Nav & Footer
       const navReserveBtn = document.querySelector('a[href="#reservation"]');
       const footerReserveBtn = document.querySelector('.about-location-btn');
 
@@ -1599,122 +1603,111 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
         });
       }
 
-      // Fehlermeldungen anzeigen
       function displayErrors(errors) {
         const errorContainer = document.getElementById('reservationFormErrors');
+        if (!errorContainer) return;
+
         if (errors.length === 0) {
           errorContainer.style.display = 'none';
           errorContainer.innerHTML = '';
           return;
         }
-        
-        const errorHTML = '<strong>⚠️ Bitte beheben Sie folgende Fehler:</strong><ul style="margin: 8px 0 0 20px; padding: 0;">' + 
-          errors.map(error => '<li style="margin: 4px 0;">' + error + '</li>').join('') + 
+
+        const errorHTML = '<strong>⚠️ Bitte beheben Sie folgende Fehler:</strong><ul style="margin: 8px 0 0 20px; padding: 0;">' +
+          errors.map(error => '<li style="margin: 4px 0;">' + error + '</li>').join('') +
           '</ul>';
-        
+
         errorContainer.innerHTML = errorHTML;
         errorContainer.style.display = 'block';
       }
 
-      // Validierungsfunktion für Reservierungsformular
       function validateReservationForm() {
-        const surname = document.getElementById('surname').value.trim();
-        const date = document.getElementById('date').value;
-        const guests = document.getElementById('guests').value;
-        const timeFrom = document.getElementById('timeFrom').value;
-        const timeTo = document.getElementById('timeTo').value;
-        const email = document.getElementById('reservation-email').value.trim();
-        
+        const surname = document.getElementById('reservation-surname')?.value.trim() ?? '';
+        const date = document.getElementById('reservation-date')?.value ?? '';
+        const guests = document.getElementById('reservation-guests')?.value ?? '';
+        const timeFrom = document.getElementById('reservation-time-from')?.value ?? '';
+        const timeTo = document.getElementById('reservation-time-to')?.value ?? '';
+        const email = document.getElementById('reservation-email')?.value.trim() ?? '';
+
         const errors = [];
-        
-        // 1. PRÜFUNG: Nachname (nicht leer und Mindestlänge)
+
         if (!surname) {
           errors.push('Bitte geben Sie Ihren Nachnamen ein.');
         } else if (surname.length < 2) {
           errors.push('Nachname muss mindestens 2 Zeichen lang sein.');
         }
-        
-        // 2. PRÜFUNG: Datum nicht in Vergangenheit
+
         if (!date) {
           errors.push('Bitte wählen Sie ein Datum.');
         } else {
           const selectedDate = new Date(date);
           const today = new Date();
           today.setHours(0, 0, 0, 0);
-          
+
           if (selectedDate < today) {
             errors.push('Das Datum darf nicht in der Vergangenheit liegen.');
           }
         }
-        
-        // 3. PRÜFUNG: Zeiten nicht leer
+
         if (!timeFrom) {
           errors.push('Bitte geben Sie die Startzeit ein.');
         }
         if (!timeTo) {
           errors.push('Bitte geben Sie die Endzeit ein.');
         }
-        
-        // 4. PRÜFUNG: Bis-Zeit nicht kleiner als Von-Zeit
+
         if (timeFrom && timeTo) {
           const [fromHour, fromMin] = timeFrom.split(':').map(Number);
           const [toHour, toMin] = timeTo.split(':').map(Number);
           const fromMinutes = fromHour * 60 + fromMin;
           const toMinutes = toHour * 60 + toMin;
-          
+
           if (toMinutes < fromMinutes) {
             errors.push('Die Endzeit darf nicht vor der Startzeit liegen.');
           }
-          
-          // Zusatz: Mindestdauer (30 Minuten)
+
           if (toMinutes === fromMinutes) {
             errors.push('Bitte wählen Sie einen Zeitraum von mindestens 30 Minuten.');
           }
-          
+
           const duration = toMinutes - fromMinutes;
           if (duration < 30) {
             errors.push('Die Reservierung muss mindestens 30 Minuten dauern.');
           }
         }
-        
-        // 5. PRÜFUNG: Geschäftszeiten (10:00 - 23:00) mit genauer Zeit
+
         if (timeFrom && timeTo) {
           const [fromHour, fromMin] = timeFrom.split(':').map(Number);
           const [toHour, toMin] = timeTo.split(':').map(Number);
-          
-          // Von-Zeit muss um 10:00 oder später sein
+
           if (fromHour < 10 || (fromHour === 10 && fromMin < 0)) {
             errors.push('Die früheste Reservierungszeit ist 10:00 Uhr.');
           }
-          
-          // Bis-Zeit muss vor oder gleich 23:00 sein
+
           if (toHour > 23 || (toHour === 23 && toMin > 0)) {
             errors.push('Die späteste Reservierungszeit ist 23:00 Uhr.');
           }
         }
-        
-        // 6. PRÜFUNG: Zukünftige Uhrzeiten bei heutigem Datum mit Mindestvorlauf
+
         if (date && timeFrom) {
           const selectedDate = new Date(date);
           const today = new Date();
           today.setHours(0, 0, 0, 0);
-          
+
           if (selectedDate.getTime() === today.getTime()) {
             const now = new Date();
             const [fromHour, fromMin] = timeFrom.split(':').map(Number);
             const reservationTime = new Date();
             reservationTime.setHours(fromHour, fromMin, 0);
-            
-            // Mindestvorlauf: 1 Stunde
+
             const minReservationTime = new Date(now.getTime() + 60 * 60 * 1000);
-            
+
             if (reservationTime <= minReservationTime) {
               errors.push('Reservierungen müssen mindestens 1 Stunde im Voraus erfolgen.');
             }
           }
         }
-        
-        // 7. PRÜFUNG: Personenzahl (2-20)
+
         if (!guests) {
           errors.push('Bitte geben Sie die Personenzahl an.');
         } else {
@@ -1725,8 +1718,7 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
             errors.push('Maximum 20 Personen pro Reservierung.');
           }
         }
-        
-        // 8. PRÜFUNG: E-Mail-Format validieren
+
         if (!email) {
           errors.push('Bitte geben Sie Ihre E-Mail-Adresse ein.');
         } else {
@@ -1735,84 +1727,82 @@ Auf unseren Social-Media-Kanälen zeigen wir aktuelle Eindrücke aus dem Riqueth
             errors.push('Bitte geben Sie eine gültige E-Mail-Adresse ein.');
           }
         }
-        
+
         return { valid: errors.length === 0, errors };
       }
-      
-      // Reservierungsformular absenden
-      reservationFormWrapper.addEventListener('submit', function(e) {
-        e.preventDefault();
-        
-        // Validierung durchführen
-        const validation = validateReservationForm();
-        
-        if (!validation.valid) {
-          // Zeige Validierungsfehler als Text im Formular
-          displayErrors(validation.errors);
-          return;
-        }
-        
-        // Fehler verstecken wenn Validierung erfolgreich
-        displayErrors([]);
-        
-        // Form Daten sammeln
-        const formData = new FormData(reservationForm);
-        
-        // AJAX Request zu Formspree (verhindert Umleitung)
-        fetch('https://formspree.io/f/mnjozpep', {
-          method: 'POST',
-          body: formData,
-          headers: {
-            'Accept': 'application/json'
+
+      if (reservationFormWrapper) {
+        reservationFormWrapper.addEventListener('submit', function(e) {
+          e.preventDefault();
+
+          const validation = validateReservationForm();
+
+          if (!validation.valid) {
+            displayErrors(validation.errors);
+            return;
           }
-        })
-        .then(response => {
-          if (response.ok) {
-            // Schließe das Formular-Modal und zeige Bestätigungs-Modal
-            closeReservationModal();
-            reservationSuccessConfirmation.style.display = 'block';
-            reservationForm.reset();
-          } else {
-            alert('Es gab einen Fehler. Bitte versuchen Sie es später erneut.');
-          }
-        })
-        .catch(error => {
-          console.error('Fehler:', error);
-          alert('Verbindungsfehler. Bitte überprüfen Sie Ihre Internetverbindung.');
+
+          displayErrors([]);
+
+          const formData = new FormData(reservationFormWrapper);
+
+          fetch('https://formspree.io/f/mnjozpep', {
+            method: 'POST',
+            body: formData,
+            headers: {
+              'Accept': 'application/json'
+            }
+          })
+          .then(response => {
+            if (response.ok) {
+              closeReservationModal();
+              if (reservationSuccessConfirmation) {
+                reservationSuccessConfirmation.style.display = 'block';
+              }
+              reservationFormWrapper.reset();
+            } else {
+              alert('Es gab einen Fehler. Bitte versuchen Sie es später erneut.');
+            }
+          })
+          .catch(error => {
+            console.error('Fehler:', error);
+            alert('Verbindungsfehler. Bitte überprüfen Sie Ihre Internetverbindung.');
+          });
         });
-      });
+      }
 
-      // Reservierungs-Modal X-Button
-      reservationCloseBtn.addEventListener('click', function() {
-        closeReservationModal();
-        displayErrors([]);
-      });
+      if (reservationCloseBtn) {
+        reservationCloseBtn.addEventListener('click', function() {
+          closeReservationModal();
+          displayErrors([]);
+        });
+      }
 
-      // Bestätigungs-Modal X-Button
-      reservationConfirmCloseBtn.addEventListener('click', function() {
-        closeReservationConfirmModal();
-      });
-      
-      // Echtzeit-Validierung: Validiere nur wenn Nutzer ein Feld verlässt (blur)
-      const formInputs = document.querySelectorAll('#reservationForm input');
-      formInputs.forEach(input => {
+      if (reservationConfirmCloseBtn) {
+        reservationConfirmCloseBtn.addEventListener('click', function() {
+          closeReservationConfirmModal();
+        });
+      }
+
+      if (closeReservationConfirmBtn) {
+        closeReservationConfirmBtn.addEventListener('click', function() {
+          closeReservationConfirmModal();
+        });
+      }
+
+      const reservationFields = document.querySelectorAll('#reservationForm input');
+      reservationFields.forEach(input => {
         input.addEventListener('blur', function() {
           const validation = validateReservationForm();
           displayErrors(validation.errors);
         });
       });
 
-      // Bestätigungs-Modal OK-Button
-      closeReservationConfirmBtn.addEventListener('click', function() {
-        closeReservationConfirmModal();
-      });
-
-      // Modals bei Klick außerhalb schließen
       window.addEventListener('click', function(e) {
-        if (e.target === reservationModal) {
+        if (reservationModal && e.target === reservationModal) {
           closeReservationModal();
         }
-        if (e.target === reservationSuccessConfirmation) {
+        if (reservationSuccessConfirmation && e.target === reservationSuccessConfirmation) {
           closeReservationConfirmModal();
         }
       });
